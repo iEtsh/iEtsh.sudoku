@@ -59819,5 +59819,16 @@
     "field": "sudokupad_solves",
     "previous": 346,
     "current": 347
+  },
+  {
+    "id": "2026-11-28T17:41:47.322809Z-0",
+    "time": "2026-11-28T17:41:47.322809Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-15s",
+    "puzzleNum": 2,
+    "title": "15s",
+    "field": "sudokupad_solves",
+    "previous": 355,
+    "current": 356
   }
 ]
