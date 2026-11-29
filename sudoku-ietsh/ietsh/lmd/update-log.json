@@ -59863,5 +59863,16 @@
     "field": "sudokupad_solves",
     "previous": 160,
     "current": 161
+  },
+  {
+    "id": "2026-11-29T00:21:50.446782Z-0",
+    "time": "2026-11-29T00:21:50.446782Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink2",
+    "puzzleNum": 18,
+    "title": "Blink II",
+    "field": "sudokupad_solves",
+    "previous": 252,
+    "current": 253
   }
 ]
