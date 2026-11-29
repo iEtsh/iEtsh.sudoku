@@ -581,7 +581,7 @@
       "stars": 3,
       "puzz": "https://sudokupad.app/z5vf5kram0",
       "lmd": "000SJN",
-      "solves": 74,
+      "solves": 75,
       "rating": "86%",
       "author_rated": false,
       "image": "images/000SJN_5f90735fc710.png",
@@ -685,5 +685,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-11-29T14:11:45.282585Z"
+  "last_check": "2026-11-29T14:21:45.098998Z"
 }

@@ -59940,5 +59940,16 @@
     "field": "sudokupad_solves",
     "previous": 151,
     "current": 152
+  },
+  {
+    "id": "2026-11-29T14:21:45.109134Z-0",
+    "time": "2026-11-29T14:21:45.109134Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-entropydominion",
+    "puzzleNum": 7,
+    "title": "Entropy Dominion",
+    "field": "solves",
+    "previous": 74,
+    "current": 75
   }
 ]
