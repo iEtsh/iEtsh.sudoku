@@ -59896,5 +59896,16 @@
     "field": "sudokupad_solves",
     "previous": 240,
     "current": 241
+  },
+  {
+    "id": "2026-11-29T11:31:51.360738Z-0",
+    "time": "2026-11-29T11:31:51.360738Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-police",
+    "puzzleNum": 42,
+    "title": "Police",
+    "field": "sudokupad_solves",
+    "previous": 157,
+    "current": 158
   }
 ]
