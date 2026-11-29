@@ -205,7 +205,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/nz5jq51lfv",
       "lmd": "000VBP",
-      "solves": 60,
+      "solves": 61,
       "sudokupad_solves": 130,
       "rating": "95%",
       "image": "images/000VBP.png",
@@ -585,7 +585,7 @@
       "rating": "86%",
       "author_rated": false,
       "image": "images/000SJN_5f90735fc710.png",
-      "sudokupad_solves": 200,
+      "sudokupad_solves": 201,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=c7d0f98f-48484-303030534a4e2d31"
     },
     {
@@ -685,5 +685,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-11-29T13:51:45.289206Z"
+  "last_check": "2026-11-29T14:01:51.219436Z"
 }

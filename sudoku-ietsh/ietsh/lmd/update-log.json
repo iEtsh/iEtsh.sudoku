@@ -59907,5 +59907,27 @@
     "field": "sudokupad_solves",
     "previous": 157,
     "current": 158
+  },
+  {
+    "id": "2026-11-29T14:01:51.234797Z-0",
+    "time": "2026-11-29T14:01:51.234797Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-heartstring",
+    "puzzleNum": 32,
+    "title": "Heartstring",
+    "field": "solves",
+    "previous": 60,
+    "current": 61
+  },
+  {
+    "id": "2026-11-29T14:01:51.234797Z-1",
+    "time": "2026-11-29T14:01:51.234797Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-entropydominion",
+    "puzzleNum": 7,
+    "title": "Entropy Dominion",
+    "field": "sudokupad_solves",
+    "previous": 200,
+    "current": 201
   }
 ]
