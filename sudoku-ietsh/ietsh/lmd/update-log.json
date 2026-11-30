@@ -60149,5 +60149,16 @@
     "field": "rating",
     "previous": "65%",
     "current": "66%"
+  },
+  {
+    "id": "2026-11-30T22:51:48.420291Z-0",
+    "time": "2026-11-30T22:51:48.420291Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-entropydominion",
+    "puzzleNum": 7,
+    "title": "Entropy Dominion",
+    "field": "sudokupad_solves",
+    "previous": 201,
+    "current": 202
   }
 ]
