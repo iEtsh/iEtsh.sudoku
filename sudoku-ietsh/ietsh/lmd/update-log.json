@@ -60083,5 +60083,27 @@
     "field": "sudokupad_solves",
     "previous": 65,
     "current": 66
+  },
+  {
+    "id": "2026-11-30T18:51:48.382640Z-0",
+    "time": "2026-11-30T18:51:48.382640Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-heartstring",
+    "puzzleNum": 32,
+    "title": "Heartstring",
+    "field": "solves",
+    "previous": 61,
+    "current": 62
+  },
+  {
+    "id": "2026-11-30T18:51:48.382640Z-1",
+    "time": "2026-11-30T18:51:48.382640Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-heartstring",
+    "puzzleNum": 32,
+    "title": "Heartstring",
+    "field": "sudokupad_solves",
+    "previous": 130,
+    "current": 131
   }
 ]
