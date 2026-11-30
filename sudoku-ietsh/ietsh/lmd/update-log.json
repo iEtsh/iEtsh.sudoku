@@ -60061,5 +60061,16 @@
     "field": "sudokupad_solves",
     "previous": 1287,
     "current": 1288
+  },
+  {
+    "id": "2026-11-30T15:31:51.949647Z-0",
+    "time": "2026-11-30T15:31:51.949647Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-processor",
+    "puzzleNum": 41,
+    "title": "Processor",
+    "field": "sudokupad_solves",
+    "previous": 64,
+    "current": 65
   }
 ]
