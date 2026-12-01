@@ -60292,5 +60292,27 @@
     "field": "sudokupad_solves",
     "previous": 498,
     "current": 499
+  },
+  {
+    "id": "2026-12-01T16:31:51.406417Z-0",
+    "time": "2026-12-01T16:31:51.406417Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-uncharted9",
+    "puzzleNum": 34,
+    "title": "Uncharted 9",
+    "field": "sudokupad_solves",
+    "previous": 273,
+    "current": 274
+  },
+  {
+    "id": "2026-12-01T16:31:51.406417Z-1",
+    "time": "2026-12-01T16:31:51.406417Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-crosscurrents2",
+    "puzzleNum": 12,
+    "title": "Crosscurrents II",
+    "field": "sudokupad_solves",
+    "previous": 227,
+    "current": 228
   }
 ]
