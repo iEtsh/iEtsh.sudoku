@@ -60281,5 +60281,16 @@
     "field": "sudokupad_solves",
     "previous": 119,
     "current": 120
+  },
+  {
+    "id": "2026-12-01T15:41:50.543148Z-0",
+    "time": "2026-12-01T15:41:50.543148Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 498,
+    "current": 499
   }
 ]
