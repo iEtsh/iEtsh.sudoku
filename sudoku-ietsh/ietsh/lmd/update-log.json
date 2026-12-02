@@ -60358,5 +60358,16 @@
     "field": "sudokupad_solves",
     "previous": 201,
     "current": 202
+  },
+  {
+    "id": "2026-12-02T09:11:50.824186Z-0",
+    "time": "2026-12-02T09:11:50.824186Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-coin",
+    "puzzleNum": 25,
+    "title": "Coin",
+    "field": "sudokupad_solves",
+    "previous": 1718,
+    "current": 1719
   }
 ]
