@@ -60391,5 +60391,16 @@
     "field": "sudokupad_solves",
     "previous": 274,
     "current": 275
+  },
+  {
+    "id": "2026-12-02T16:21:45.651500Z-0",
+    "time": "2026-12-02T16:21:45.651500Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-processor",
+    "puzzleNum": 41,
+    "title": "Processor",
+    "field": "solves",
+    "previous": 16,
+    "current": 17
   }
 ]
