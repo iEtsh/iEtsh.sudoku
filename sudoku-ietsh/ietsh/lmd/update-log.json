@@ -60369,5 +60369,27 @@
     "field": "sudokupad_solves",
     "previous": 1718,
     "current": 1719
+  },
+  {
+    "id": "2026-12-02T14:31:49.603704Z-0",
+    "time": "2026-12-02T14:31:49.603704Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-processor",
+    "puzzleNum": 41,
+    "title": "Processor",
+    "field": "sudokupad_solves",
+    "previous": 66,
+    "current": 67
+  },
+  {
+    "id": "2026-12-02T14:31:49.603704Z-1",
+    "time": "2026-12-02T14:31:49.603704Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-uncharted9",
+    "puzzleNum": 34,
+    "title": "Uncharted 9",
+    "field": "sudokupad_solves",
+    "previous": 274,
+    "current": 275
   }
 ]
