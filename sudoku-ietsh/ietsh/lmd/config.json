@@ -160,7 +160,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/fv3z1s15iy",
       "lmd": "000VCU",
-      "solves": 81,
+      "solves": 82,
       "sudokupad_solves": 242,
       "rating": "92%",
       "image": "images/000VCU.png",
@@ -680,10 +680,10 @@
       "rating": "81%",
       "author_rated": false,
       "image": "images/000SBZ_7888010316bd.png",
-      "sudokupad_solves": 499,
+      "sudokupad_solves": 500,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=6e6b6efb-48131-30303053425a2d31",
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-03T21:41:43.931670Z"
+  "last_check": "2026-12-03T21:51:48.424298Z"
 }

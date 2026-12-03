@@ -60534,5 +60534,27 @@
     "field": "sudokupad_solves",
     "previous": 1289,
     "current": 1290
+  },
+  {
+    "id": "2026-12-03T21:51:48.438883Z-0",
+    "time": "2026-12-03T21:51:48.438883Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-renbanzipperii",
+    "puzzleNum": 35,
+    "title": "Renban Zipper II",
+    "field": "solves",
+    "previous": 81,
+    "current": 82
+  },
+  {
+    "id": "2026-12-03T21:51:48.438883Z-1",
+    "time": "2026-12-03T21:51:48.438883Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 499,
+    "current": 500
   }
 ]
