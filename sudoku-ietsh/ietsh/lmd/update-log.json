@@ -60468,5 +60468,16 @@
     "field": "sudokupad_solves",
     "previous": 298,
     "current": 299
+  },
+  {
+    "id": "2026-12-03T06:01:48.681974Z-0",
+    "time": "2026-12-03T06:01:48.681974Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-27svs28s",
+    "puzzleNum": 28,
+    "title": "27s vs 28s",
+    "field": "sudokupad_solves",
+    "previous": 107,
+    "current": 108
   }
 ]
