@@ -60501,5 +60501,16 @@
     "field": "sudokupad_solves",
     "previous": 121,
     "current": 122
+  },
+  {
+    "id": "2026-12-03T14:31:50.606005Z-0",
+    "time": "2026-12-03T14:31:50.606005Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-harrypotter2chamberofsecretstheserpentkingbasilisk",
+    "puzzleNum": 43,
+    "title": "Harry Potter 2: Chamber of Secrets – The Serpent King: Basilisk!",
+    "field": "solves",
+    "previous": 31,
+    "current": 32
   }
 ]

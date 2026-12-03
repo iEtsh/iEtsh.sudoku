@@ -40,7 +40,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/2m44kpfskj?setting-outlinesondigits=true",
       "lmd": "000TX8",
-      "solves": 31,
+      "solves": 32,
       "sudokupad_solves": 80,
       "rating": "86%",
       "image": "images/000TX8.jpg",
@@ -685,5 +685,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-03T14:21:44.161529Z"
+  "last_check": "2026-12-03T14:31:50.590358Z"
 }
