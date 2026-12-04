@@ -61417,5 +61417,27 @@
     "field": "sudokupad_solves",
     "previous": 167,
     "current": 181
+  },
+  {
+    "id": "2026-12-04T21:11:52.371804Z-0",
+    "time": "2026-12-04T21:11:52.371804Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 181,
+    "current": 183
+  },
+  {
+    "id": "2026-12-04T21:11:52.371804Z-1",
+    "time": "2026-12-04T21:11:52.371804Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-origami",
+    "puzzleNum": 26,
+    "title": "Origami",
+    "field": "sudokupad_solves",
+    "previous": 300,
+    "current": 301
   }
 ]
