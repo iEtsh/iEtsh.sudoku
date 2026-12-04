@@ -60735,5 +60735,49 @@
     "field": "sudokupad_solves",
     "previous": 11,
     "current": 18
+  },
+  {
+    "id": "2026-12-04T17:21:51.031446Z-0",
+    "time": "2026-12-04T17:21:51.031446Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "solves",
+    "previous": 3,
+    "current": 6
+  },
+  {
+    "id": "2026-12-04T17:21:51.031446Z-1",
+    "time": "2026-12-04T17:21:51.031446Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 18,
+    "current": 22
+  },
+  {
+    "id": "2026-12-04T17:21:51.031446Z-2",
+    "time": "2026-12-04T17:21:51.031446Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-16s",
+    "puzzleNum": 8,
+    "title": "16s",
+    "field": "solves",
+    "previous": 58,
+    "current": 59
+  },
+  {
+    "id": "2026-12-04T17:21:51.031446Z-3",
+    "time": "2026-12-04T17:21:51.031446Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-16s",
+    "puzzleNum": 8,
+    "title": "16s",
+    "field": "sudokupad_solves",
+    "previous": 140,
+    "current": 141
   }
 ]
