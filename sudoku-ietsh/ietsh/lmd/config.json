@@ -2,6 +2,21 @@
   "opts": {},
   "items": [
     {
+      "num": 46,
+      "id": "ietsh-tetris",
+      "title": "Tetris",
+      "date": "04. December 2026, 17:37",
+      "stars": 1,
+      "author_rated": true,
+      "puzz": "https://sudokupad.app/1bs4gc1spt",
+      "lmd": "000WE7",
+      "solves": 0,
+      "sudokupad_solves": null,
+      "rating": "N/A",
+      "image": "images/000WE7_9e958067b066.png",
+      "image_source": "https://logic-masters.de/Dateien/bild.php?data=ada01704-55271-3030305745372d31"
+    },
+    {
       "num": 45,
       "id": "ietsh-policeii",
       "title": "Police II",
@@ -685,5 +700,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-04T16:31:48.421487Z"
+  "last_check": "2026-12-04T16:42:02.868792Z"
 }
