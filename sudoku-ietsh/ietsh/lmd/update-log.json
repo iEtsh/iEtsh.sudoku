@@ -60812,5 +60812,71 @@
     "field": "sudokupad_solves",
     "previous": 30,
     "current": 35
+  },
+  {
+    "id": "2026-12-04T17:51:56.981890Z-0",
+    "time": "2026-12-04T17:51:56.981890Z",
+    "type": "Author Rating Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "author_rated",
+    "previous": true,
+    "current": false
+  },
+  {
+    "id": "2026-12-04T17:51:56.981890Z-1",
+    "time": "2026-12-04T17:51:56.981890Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "solves",
+    "previous": 13,
+    "current": 15
+  },
+  {
+    "id": "2026-12-04T17:51:56.981890Z-2",
+    "time": "2026-12-04T17:51:56.981890Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 35,
+    "current": 41
+  },
+  {
+    "id": "2026-12-04T17:51:56.981890Z-3",
+    "time": "2026-12-04T17:51:56.981890Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "rating",
+    "previous": "N/A",
+    "current": "93%"
+  },
+  {
+    "id": "2026-12-04T17:51:56.981890Z-4",
+    "time": "2026-12-04T17:51:56.981890Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-coin",
+    "puzzleNum": 25,
+    "title": "Coin",
+    "field": "sudokupad_solves",
+    "previous": 1719,
+    "current": 1720
+  },
+  {
+    "id": "2026-12-04T17:51:56.981890Z-5",
+    "time": "2026-12-04T17:51:56.981890Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 500,
+    "current": 501
   }
 ]

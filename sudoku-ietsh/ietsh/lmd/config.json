@@ -7,12 +7,12 @@
       "title": "Tetris",
       "date": "04. December 2026, 17:37",
       "stars": 1,
-      "author_rated": true,
+      "author_rated": false,
       "puzz": "https://sudokupad.app/1bs4gc1spt",
       "lmd": "000WE7",
-      "solves": 13,
-      "sudokupad_solves": 35,
-      "rating": "N/A",
+      "solves": 15,
+      "sudokupad_solves": 41,
+      "rating": "93%",
       "image": "images/000WE7_9e958067b066.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=ada01704-55271-3030305745372d31"
     },
@@ -328,7 +328,7 @@
       "rating": "94%",
       "author_rated": false,
       "image": "images/000UVR.jpg",
-      "sudokupad_solves": 1719,
+      "sudokupad_solves": 1720,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=f7fca2e8-52706-3030305556522d31"
     },
     {
@@ -695,10 +695,10 @@
       "rating": "81%",
       "author_rated": false,
       "image": "images/000SBZ_7888010316bd.png",
-      "sudokupad_solves": 500,
+      "sudokupad_solves": 501,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=6e6b6efb-48131-30303053425a2d31",
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-04T17:41:55.037253Z"
+  "last_check": "2026-12-04T17:51:56.968399Z"
 }
