@@ -61274,5 +61274,49 @@
     "field": "solves",
     "previous": 82,
     "current": 83
+  },
+  {
+    "id": "2026-12-04T20:21:58.641825Z-0",
+    "time": "2026-12-04T20:21:58.641825Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "solves",
+    "previous": 45,
+    "current": 46
+  },
+  {
+    "id": "2026-12-04T20:21:58.641825Z-1",
+    "time": "2026-12-04T20:21:58.641825Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 141,
+    "current": 146
+  },
+  {
+    "id": "2026-12-04T20:21:58.641825Z-2",
+    "time": "2026-12-04T20:21:58.641825Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots7",
+    "puzzleNum": 24,
+    "title": "Vibrant Spots VII - Special Edition",
+    "field": "solves",
+    "previous": 93,
+    "current": 94
+  },
+  {
+    "id": "2026-12-04T20:21:58.641825Z-3",
+    "time": "2026-12-04T20:21:58.641825Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots7",
+    "puzzleNum": 24,
+    "title": "Vibrant Spots VII - Special Edition",
+    "field": "sudokupad_solves",
+    "previous": 203,
+    "current": 204
   }
 ]
