@@ -60633,5 +60633,16 @@
     "field": "sudokupad_solves",
     "previous": 94,
     "current": 95
+  },
+  {
+    "id": "2026-12-04T13:21:48.920728Z-0",
+    "time": "2026-12-04T13:21:48.920728Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-origami",
+    "puzzleNum": 26,
+    "title": "Origami",
+    "field": "sudokupad_solves",
+    "previous": 299,
+    "current": 300
   }
 ]
