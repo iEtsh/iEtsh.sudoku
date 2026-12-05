@@ -10,8 +10,8 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/1bs4gc1spt",
       "lmd": "000WE7",
-      "solves": 95,
-      "sudokupad_solves": 321,
+      "solves": 96,
+      "sudokupad_solves": 324,
       "rating": "91%",
       "image": "images/000WE7_9e958067b066.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=ada01704-55271-3030305745372d31"
@@ -700,5 +700,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-05T01:42:03.781180Z"
+  "last_check": "2026-12-05T01:51:51.137521Z"
 }
