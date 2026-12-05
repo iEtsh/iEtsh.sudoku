@@ -10,8 +10,8 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/1bs4gc1spt",
       "lmd": "000WE7",
-      "solves": 150,
-      "sudokupad_solves": 555,
+      "solves": 151,
+      "sudokupad_solves": 559,
       "rating": "91%",
       "image": "images/000WE7_9e958067b066.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=ada01704-55271-3030305745372d31"
@@ -190,7 +190,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/7t90zlfvf3",
       "lmd": "000VE4",
-      "solves": 121,
+      "solves": 122,
       "sudokupad_solves": 276,
       "rating": "96%",
       "image": "images/000VE4.png",
@@ -700,5 +700,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-05T21:02:01.008467Z"
+  "last_check": "2026-12-05T21:11:49.549430Z"
 }

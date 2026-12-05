@@ -63760,5 +63760,38 @@
     "field": "sudokupad_solves",
     "previous": 554,
     "current": 555
+  },
+  {
+    "id": "2026-12-05T21:11:49.558919Z-0",
+    "time": "2026-12-05T21:11:49.558919Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "solves",
+    "previous": 150,
+    "current": 151
+  },
+  {
+    "id": "2026-12-05T21:11:49.558919Z-1",
+    "time": "2026-12-05T21:11:49.558919Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 555,
+    "current": 559
+  },
+  {
+    "id": "2026-12-05T21:11:49.558919Z-2",
+    "time": "2026-12-05T21:11:49.558919Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-uncharted9",
+    "puzzleNum": 34,
+    "title": "Uncharted 9",
+    "field": "solves",
+    "previous": 121,
+    "current": 122
   }
 ]
