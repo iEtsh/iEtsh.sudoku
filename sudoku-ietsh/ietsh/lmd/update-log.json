@@ -62528,5 +62528,16 @@
     "field": "rating",
     "previous": "92%",
     "current": "91%"
+  },
+  {
+    "id": "2026-12-05T07:11:49.032953Z-0",
+    "time": "2026-12-05T07:11:49.032953Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 391,
+    "current": 393
   }
 ]
