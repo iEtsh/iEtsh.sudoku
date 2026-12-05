@@ -63793,5 +63793,38 @@
     "field": "solves",
     "previous": 121,
     "current": 122
+  },
+  {
+    "id": "2026-12-05T21:21:54.448627Z-0",
+    "time": "2026-12-05T21:21:54.448627Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "solves",
+    "previous": 151,
+    "current": 152
+  },
+  {
+    "id": "2026-12-05T21:21:54.448627Z-1",
+    "time": "2026-12-05T21:21:54.448627Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 559,
+    "current": 561
+  },
+  {
+    "id": "2026-12-05T21:21:54.448627Z-2",
+    "time": "2026-12-05T21:21:54.448627Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "sudokupad_solves",
+    "previous": 1290,
+    "current": 1291
   }
 ]
