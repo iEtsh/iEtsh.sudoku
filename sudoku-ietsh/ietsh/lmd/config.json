@@ -310,7 +310,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/tmj363gk27",
       "lmd": "000V0C",
-      "solves": 87,
+      "solves": 88,
       "sudokupad_solves": 301,
       "rating": "89%",
       "image": "images/000V0C.jpg",
@@ -700,5 +700,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-06T17:51:44.384062Z"
+  "last_check": "2026-12-06T18:01:58.831688Z"
 }

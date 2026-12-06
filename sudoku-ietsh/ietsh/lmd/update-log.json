@@ -64981,5 +64981,16 @@
     "field": "sudokupad_solves",
     "previous": 675,
     "current": 676
+  },
+  {
+    "id": "2026-12-06T18:01:58.845263Z-0",
+    "time": "2026-12-06T18:01:58.845263Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-origami",
+    "puzzleNum": 26,
+    "title": "Origami",
+    "field": "solves",
+    "previous": 87,
+    "current": 88
   }
 ]
