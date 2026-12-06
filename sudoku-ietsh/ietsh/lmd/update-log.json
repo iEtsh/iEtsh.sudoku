@@ -64211,5 +64211,27 @@
     "field": "sudokupad_solves",
     "previous": 595,
     "current": 596
+  },
+  {
+    "id": "2026-12-06T02:11:54.428754Z-0",
+    "time": "2026-12-06T02:11:54.428754Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink2",
+    "puzzleNum": 18,
+    "title": "Blink II",
+    "field": "solves",
+    "previous": 110,
+    "current": 111
+  },
+  {
+    "id": "2026-12-06T02:11:54.428754Z-1",
+    "time": "2026-12-06T02:11:54.428754Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink2",
+    "puzzleNum": 18,
+    "title": "Blink II",
+    "field": "sudokupad_solves",
+    "previous": 255,
+    "current": 256
   }
 ]
