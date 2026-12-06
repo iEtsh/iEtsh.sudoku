@@ -65146,5 +65146,16 @@
     "field": "sudokupad_solves",
     "previous": 688,
     "current": 689
+  },
+  {
+    "id": "2026-12-06T20:51:51.081848Z-0",
+    "time": "2026-12-06T20:51:51.081848Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots6",
+    "puzzleNum": 23,
+    "title": "Vibrant Spots VI - Special Edition",
+    "field": "sudokupad_solves",
+    "previous": 352,
+    "current": 353
   }
 ]
