@@ -64277,5 +64277,38 @@
     "field": "sudokupad_solves",
     "previous": 598,
     "current": 601
+  },
+  {
+    "id": "2026-12-06T03:01:52.540368Z-0",
+    "time": "2026-12-06T03:01:52.540368Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 601,
+    "current": 602
+  },
+  {
+    "id": "2026-12-06T03:01:52.540368Z-1",
+    "time": "2026-12-06T03:01:52.540368Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-27svs28s",
+    "puzzleNum": 28,
+    "title": "27s vs 28s",
+    "field": "solves",
+    "previous": 43,
+    "current": 44
+  },
+  {
+    "id": "2026-12-06T03:01:52.540368Z-2",
+    "time": "2026-12-06T03:01:52.540368Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-27svs28s",
+    "puzzleNum": 28,
+    "title": "27s vs 28s",
+    "field": "sudokupad_solves",
+    "previous": 108,
+    "current": 109
   }
 ]
