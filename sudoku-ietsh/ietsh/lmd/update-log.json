@@ -67107,5 +67107,38 @@
     "field": "rating",
     "previous": "86%",
     "current": "88%"
+  },
+  {
+    "id": "2026-12-07T12:31:59.792804Z-0",
+    "time": "2026-12-07T12:31:59.792804Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "solves",
+    "previous": 51,
+    "current": 53
+  },
+  {
+    "id": "2026-12-07T12:31:59.792804Z-1",
+    "time": "2026-12-07T12:31:59.792804Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 205,
+    "current": 208
+  },
+  {
+    "id": "2026-12-07T12:31:59.792804Z-2",
+    "time": "2026-12-07T12:31:59.792804Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 737,
+    "current": 738
   }
 ]
