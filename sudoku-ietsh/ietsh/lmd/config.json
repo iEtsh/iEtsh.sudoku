@@ -10,9 +10,9 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/nzsqq2yq8l",
       "lmd": "000WFL",
-      "solves": 43,
-      "sudokupad_solves": 161,
-      "rating": "86%",
+      "solves": 44,
+      "sudokupad_solves": 166,
+      "rating": "85%",
       "image": "images/000WFL_241b266fd1be.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=7e06520c-55330-30303057464c2d31"
     },
@@ -715,5 +715,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-07T10:31:51.541383Z"
+  "last_check": "2026-12-07T10:41:56.371963Z"
 }
