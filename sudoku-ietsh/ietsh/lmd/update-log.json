@@ -67767,5 +67767,38 @@
     "field": "sudokupad_solves",
     "previous": 752,
     "current": 754
+  },
+  {
+    "id": "2026-12-07T16:52:08.155998Z-0",
+    "time": "2026-12-07T16:52:08.155998Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 293,
+    "current": 297
+  },
+  {
+    "id": "2026-12-07T16:52:08.155998Z-1",
+    "time": "2026-12-07T16:52:08.155998Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 754,
+    "current": 755
+  },
+  {
+    "id": "2026-12-07T16:52:08.155998Z-2",
+    "time": "2026-12-07T16:52:08.155998Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-harrypotter2chamberofsecretstheserpentkingbasilisk",
+    "puzzleNum": 43,
+    "title": "Harry Potter 2: Chamber of Secrets – The Serpent King: Basilisk!",
+    "field": "sudokupad_solves",
+    "previous": 81,
+    "current": 82
   }
 ]
