@@ -2,6 +2,21 @@
   "opts": {},
   "items": [
     {
+      "num": 47,
+      "id": "ietsh-tetris2",
+      "title": "Tetris 2",
+      "date": "07. December 2026, 01:09",
+      "stars": 2,
+      "author_rated": true,
+      "puzz": "https://sudokupad.app/nzsqq2yq8l",
+      "lmd": "000WFL",
+      "solves": 0,
+      "sudokupad_solves": 1,
+      "rating": "N/A",
+      "image": "images/000WFL_241b266fd1be.png",
+      "image_source": "https://logic-masters.de/Dateien/bild.php?data=7e06520c-55330-30303057464c2d31"
+    },
+    {
       "num": 46,
       "id": "ietsh-tetris",
       "title": "Tetris",
@@ -700,5 +715,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-07T00:01:54.164882Z"
+  "last_check": "2026-12-07T00:11:56.295054Z"
 }
