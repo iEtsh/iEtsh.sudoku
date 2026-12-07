@@ -68636,5 +68636,27 @@
     "field": "sudokupad_solves",
     "previous": 778,
     "current": 779
+  },
+  {
+    "id": "2026-12-07T22:01:55.666956Z-0",
+    "time": "2026-12-07T22:01:55.666956Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-processor",
+    "puzzleNum": 41,
+    "title": "Processor",
+    "field": "sudokupad_solves",
+    "previous": 67,
+    "current": 68
+  },
+  {
+    "id": "2026-12-07T22:01:55.666956Z-1",
+    "time": "2026-12-07T22:01:55.666956Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-15s",
+    "puzzleNum": 2,
+    "title": "15s",
+    "field": "sudokupad_solves",
+    "previous": 357,
+    "current": 358
   }
 ]
