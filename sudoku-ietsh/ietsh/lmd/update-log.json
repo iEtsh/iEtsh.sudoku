@@ -67525,5 +67525,27 @@
     "field": "sudokupad_solves",
     "previous": 259,
     "current": 264
+  },
+  {
+    "id": "2026-12-07T15:42:03.417530Z-0",
+    "time": "2026-12-07T15:42:03.417530Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 264,
+    "current": 267
+  },
+  {
+    "id": "2026-12-07T15:42:03.417530Z-1",
+    "time": "2026-12-07T15:42:03.417530Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 504,
+    "current": 505
   }
 ]
