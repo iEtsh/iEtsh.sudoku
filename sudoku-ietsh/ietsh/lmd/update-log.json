@@ -69780,5 +69780,27 @@
     "field": "sudokupad_solves",
     "previous": 801,
     "current": 802
+  },
+  {
+    "id": "2026-12-08T09:51:53.106980Z-0",
+    "time": "2026-12-08T09:51:53.106980Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 479,
+    "current": 482
+  },
+  {
+    "id": "2026-12-08T09:51:53.106980Z-1",
+    "time": "2026-12-08T09:51:53.106980Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "sudokupad_solves",
+    "previous": 1294,
+    "current": 1295
   }
 ]
