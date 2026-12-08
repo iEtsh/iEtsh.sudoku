@@ -70759,5 +70759,38 @@
     "field": "sudokupad_solves",
     "previous": 126,
     "current": 127
+  },
+  {
+    "id": "2026-12-08T22:31:53.220994Z-0",
+    "time": "2026-12-08T22:31:53.220994Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 524,
+    "current": 525
+  },
+  {
+    "id": "2026-12-08T22:31:53.220994Z-1",
+    "time": "2026-12-08T22:31:53.220994Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 826,
+    "current": 827
+  },
+  {
+    "id": "2026-12-08T22:31:53.220994Z-2",
+    "time": "2026-12-08T22:31:53.220994Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-harrypotter1",
+    "puzzleNum": 4,
+    "title": "Harry Potter 1: Chase! Hogwarts Express: Platform 9¾",
+    "field": "sudokupad_solves",
+    "previous": 179,
+    "current": 180
   }
 ]
