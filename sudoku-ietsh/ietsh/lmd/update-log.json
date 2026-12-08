@@ -70055,5 +70055,27 @@
     "field": "sudokupad_solves",
     "previous": 498,
     "current": 499
+  },
+  {
+    "id": "2026-12-08T13:51:50.503284Z-0",
+    "time": "2026-12-08T13:51:50.503284Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-lucifersfall",
+    "puzzleNum": 11,
+    "title": "Lucifer's Fall",
+    "field": "sudokupad_solves",
+    "previous": 148,
+    "current": 149
+  },
+  {
+    "id": "2026-12-08T13:51:50.503284Z-1",
+    "time": "2026-12-08T13:51:50.503284Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 507,
+    "current": 508
   }
 ]

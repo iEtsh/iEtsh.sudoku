@@ -553,7 +553,7 @@
       "rating": "84%",
       "author_rated": false,
       "image": "images/000TSS.png",
-      "sudokupad_solves": 148,
+      "sudokupad_solves": 149,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=eaf5467f-50911-3030305453532d31"
     },
     {
@@ -710,10 +710,10 @@
       "rating": "81%",
       "author_rated": false,
       "image": "images/000SBZ_7888010316bd.png",
-      "sudokupad_solves": 507,
+      "sudokupad_solves": 508,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=6e6b6efb-48131-30303053425a2d31",
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-08T13:42:00.282176Z"
+  "last_check": "2026-12-08T13:51:50.490948Z"
 }
