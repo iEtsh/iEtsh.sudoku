@@ -70352,5 +70352,27 @@
     "field": "sudokupad_solves",
     "previous": 159,
     "current": 160
+  },
+  {
+    "id": "2026-12-08T17:32:03.478224Z-0",
+    "time": "2026-12-08T17:32:03.478224Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 817,
+    "current": 819
+  },
+  {
+    "id": "2026-12-08T17:32:03.478224Z-1",
+    "time": "2026-12-08T17:32:03.478224Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-police",
+    "puzzleNum": 42,
+    "title": "Police",
+    "field": "solves",
+    "previous": 60,
+    "current": 61
   }
 ]
