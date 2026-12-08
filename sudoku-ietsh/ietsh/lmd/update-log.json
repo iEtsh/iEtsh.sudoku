@@ -69175,5 +69175,38 @@
     "field": "rating",
     "previous": "82%",
     "current": "83%"
+  },
+  {
+    "id": "2026-12-08T02:51:56.478388Z-0",
+    "time": "2026-12-08T02:51:56.478388Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 789,
+    "current": 790
+  },
+  {
+    "id": "2026-12-08T02:51:56.478388Z-1",
+    "time": "2026-12-08T02:51:56.478388Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "solves",
+    "previous": 60,
+    "current": 61
+  },
+  {
+    "id": "2026-12-08T02:51:56.478388Z-2",
+    "time": "2026-12-08T02:51:56.478388Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 506,
+    "current": 507
   }
 ]
