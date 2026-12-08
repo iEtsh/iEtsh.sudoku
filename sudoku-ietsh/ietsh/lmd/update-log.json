@@ -70264,5 +70264,16 @@
     "field": "rating",
     "previous": "84%",
     "current": "85%"
+  },
+  {
+    "id": "2026-12-08T16:21:58.047785Z-0",
+    "time": "2026-12-08T16:21:58.047785Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-breadcrumbs",
+    "puzzleNum": 29,
+    "title": "Breadcrumbs",
+    "field": "sudokupad_solves",
+    "previous": 152,
+    "current": 153
   }
 ]
