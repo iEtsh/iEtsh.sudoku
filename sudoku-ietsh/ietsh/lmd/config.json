@@ -11,7 +11,7 @@
       "puzz": "https://sudokupad.app/nzsqq2yq8l",
       "lmd": "000WFL",
       "solves": 128,
-      "sudokupad_solves": 519,
+      "sudokupad_solves": 521,
       "rating": "85%",
       "image": "images/000WFL_241b266fd1be.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=7e06520c-55330-30303057464c2d31"
@@ -25,7 +25,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/1bs4gc1spt",
       "lmd": "000WE7",
-      "solves": 215,
+      "solves": 217,
       "sudokupad_solves": 826,
       "rating": "91%",
       "image": "images/000WE7_9e958067b066.png",
@@ -715,5 +715,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-08T21:11:50.080860Z"
+  "last_check": "2026-12-08T21:21:54.208447Z"
 }

@@ -70704,5 +70704,27 @@
     "field": "sudokupad_solves",
     "previous": 825,
     "current": 826
+  },
+  {
+    "id": "2026-12-08T21:21:54.223882Z-0",
+    "time": "2026-12-08T21:21:54.223882Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 519,
+    "current": 521
+  },
+  {
+    "id": "2026-12-08T21:21:54.223882Z-1",
+    "time": "2026-12-08T21:21:54.223882Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "solves",
+    "previous": 215,
+    "current": 217
   }
 ]
