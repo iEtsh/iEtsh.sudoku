@@ -70286,5 +70286,16 @@
     "field": "sudokupad_solves",
     "previous": 816,
     "current": 817
+  },
+  {
+    "id": "2026-12-08T17:02:06.475255Z-0",
+    "time": "2026-12-08T17:02:06.475255Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-divergent",
+    "puzzleNum": 27,
+    "title": "Divergent",
+    "field": "sudokupad_solves",
+    "previous": 170,
+    "current": 171
   }
 ]
