@@ -26,7 +26,7 @@
       "puzz": "https://sudokupad.app/1bs4gc1spt",
       "lmd": "000WE7",
       "solves": 219,
-      "sudokupad_solves": 834,
+      "sudokupad_solves": 836,
       "rating": "91%",
       "image": "images/000WE7_9e958067b066.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=ada01704-55271-3030305745372d31"
@@ -414,11 +414,11 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/l0vo4o13rd",
       "lmd": "000UFT",
-      "solves": 217,
+      "solves": 218,
       "rating": "85%",
       "author_rated": false,
       "image": "images/000UFT.png",
-      "sudokupad_solves": 591,
+      "sudokupad_solves": 592,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=21b0b8f5-51976-3030305546542d31"
     },
     {
@@ -429,11 +429,11 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/505e2zbaw0",
       "lmd": "000UDT",
-      "solves": 163,
+      "solves": 164,
       "rating": "79%",
       "author_rated": false,
       "image": "images/000UDT.png",
-      "sudokupad_solves": 344,
+      "sudokupad_solves": 345,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=2108b83a-51855-3030305544542d31"
     },
     {
@@ -715,5 +715,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-09T03:12:06.183342Z"
+  "last_check": "2026-12-09T03:21:55.706733Z"
 }
