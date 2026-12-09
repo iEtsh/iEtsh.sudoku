@@ -71694,5 +71694,27 @@
     "field": "sudokupad_solves",
     "previous": 124,
     "current": 125
+  },
+  {
+    "id": "2026-12-09T17:02:00.111978Z-0",
+    "time": "2026-12-09T17:02:00.111978Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-policeii",
+    "puzzleNum": 45,
+    "title": "Police II",
+    "field": "solves",
+    "previous": 50,
+    "current": 51
+  },
+  {
+    "id": "2026-12-09T17:02:00.111978Z-1",
+    "time": "2026-12-09T17:02:00.111978Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-policeii",
+    "puzzleNum": 45,
+    "title": "Police II",
+    "field": "rating",
+    "previous": "89%",
+    "current": "90%"
   }
 ]
