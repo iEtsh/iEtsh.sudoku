@@ -71595,5 +71595,38 @@
     "field": "rating",
     "previous": "86%",
     "current": "87%"
+  },
+  {
+    "id": "2026-12-09T15:31:52.025469Z-0",
+    "time": "2026-12-09T15:31:52.025469Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "solves",
+    "previous": 135,
+    "current": 136
+  },
+  {
+    "id": "2026-12-09T15:31:52.025469Z-1",
+    "time": "2026-12-09T15:31:52.025469Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 552,
+    "current": 553
+  },
+  {
+    "id": "2026-12-09T15:31:52.025469Z-2",
+    "time": "2026-12-09T15:31:52.025469Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-coin",
+    "puzzleNum": 25,
+    "title": "Coin",
+    "field": "solves",
+    "previous": 157,
+    "current": 158
   }
 ]
