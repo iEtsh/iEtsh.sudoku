@@ -71683,5 +71683,16 @@
     "field": "sudokupad_solves",
     "previous": 846,
     "current": 847
+  },
+  {
+    "id": "2026-12-09T16:51:57.684425Z-0",
+    "time": "2026-12-09T16:51:57.684425Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-policeii",
+    "puzzleNum": 45,
+    "title": "Police II",
+    "field": "sudokupad_solves",
+    "previous": 124,
+    "current": 125
   }
 ]
