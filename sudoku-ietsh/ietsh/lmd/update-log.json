@@ -70957,5 +70957,38 @@
     "field": "solves",
     "previous": 218,
     "current": 219
+  },
+  {
+    "id": "2026-12-09T01:31:55.279198Z-0",
+    "time": "2026-12-09T01:31:55.279198Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 531,
+    "current": 532
+  },
+  {
+    "id": "2026-12-09T01:31:55.279198Z-1",
+    "time": "2026-12-09T01:31:55.279198Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink",
+    "puzzleNum": 15,
+    "title": "Blink",
+    "field": "solves",
+    "previous": 167,
+    "current": 168
+  },
+  {
+    "id": "2026-12-09T01:31:55.279198Z-2",
+    "time": "2026-12-09T01:31:55.279198Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink",
+    "puzzleNum": 15,
+    "title": "Blink",
+    "field": "sudokupad_solves",
+    "previous": 317,
+    "current": 318
   }
 ]
