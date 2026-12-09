@@ -71771,5 +71771,27 @@
     "field": "solves",
     "previous": 210,
     "current": 211
+  },
+  {
+    "id": "2026-12-09T17:41:51.366994Z-0",
+    "time": "2026-12-09T17:41:51.366994Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink3",
+    "puzzleNum": 19,
+    "title": "Blink III",
+    "field": "solves",
+    "previous": 164,
+    "current": 165
+  },
+  {
+    "id": "2026-12-09T17:41:51.366994Z-1",
+    "time": "2026-12-09T17:41:51.366994Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink3",
+    "puzzleNum": 19,
+    "title": "Blink III",
+    "field": "sudokupad_solves",
+    "previous": 345,
+    "current": 346
   }
 ]
