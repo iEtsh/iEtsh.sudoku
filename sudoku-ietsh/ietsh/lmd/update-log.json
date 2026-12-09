@@ -71716,5 +71716,60 @@
     "field": "rating",
     "previous": "89%",
     "current": "90%"
+  },
+  {
+    "id": "2026-12-09T17:31:54.701986Z-0",
+    "time": "2026-12-09T17:31:54.701986Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 554,
+    "current": 555
+  },
+  {
+    "id": "2026-12-09T17:31:54.701986Z-1",
+    "time": "2026-12-09T17:31:54.701986Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 847,
+    "current": 848
+  },
+  {
+    "id": "2026-12-09T17:31:54.701986Z-2",
+    "time": "2026-12-09T17:31:54.701986Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-harrypotter2chamberofsecretstheserpentkingbasilisk",
+    "puzzleNum": 43,
+    "title": "Harry Potter 2: Chamber of Secrets – The Serpent King: Basilisk!",
+    "field": "solves",
+    "previous": 34,
+    "current": 35
+  },
+  {
+    "id": "2026-12-09T17:31:54.701986Z-3",
+    "time": "2026-12-09T17:31:54.701986Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-harrypotter2chamberofsecretstheserpentkingbasilisk",
+    "puzzleNum": 43,
+    "title": "Harry Potter 2: Chamber of Secrets – The Serpent King: Basilisk!",
+    "field": "sudokupad_solves",
+    "previous": 82,
+    "current": 83
+  },
+  {
+    "id": "2026-12-09T17:31:54.701986Z-4",
+    "time": "2026-12-09T17:31:54.701986Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink5",
+    "puzzleNum": 21,
+    "title": "Blink V",
+    "field": "solves",
+    "previous": 210,
+    "current": 211
   }
 ]
