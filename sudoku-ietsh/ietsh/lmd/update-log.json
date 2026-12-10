@@ -72134,5 +72134,38 @@
     "field": "sudokupad_solves",
     "previous": 288,
     "current": 289
+  },
+  {
+    "id": "2026-12-10T03:31:52.298587Z-0",
+    "time": "2026-12-10T03:31:52.298587Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 568,
+    "current": 569
+  },
+  {
+    "id": "2026-12-10T03:31:52.298587Z-1",
+    "time": "2026-12-10T03:31:52.298587Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots5",
+    "puzzleNum": 22,
+    "title": "Vibrant Spots V",
+    "field": "solves",
+    "previous": 132,
+    "current": 133
+  },
+  {
+    "id": "2026-12-10T03:31:52.298587Z-2",
+    "time": "2026-12-10T03:31:52.298587Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots5",
+    "puzzleNum": 22,
+    "title": "Vibrant Spots V",
+    "field": "sudokupad_solves",
+    "previous": 385,
+    "current": 386
   }
 ]
