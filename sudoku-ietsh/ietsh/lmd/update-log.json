@@ -72863,5 +72863,38 @@
     "field": "rating",
     "previous": "86%",
     "current": "88%"
+  },
+  {
+    "id": "2026-12-10T12:51:59.418573Z-0",
+    "time": "2026-12-10T12:51:59.418573Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 20,
+    "current": 22
+  },
+  {
+    "id": "2026-12-10T12:51:59.418573Z-1",
+    "time": "2026-12-10T12:51:59.418573Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 61,
+    "current": 65
+  },
+  {
+    "id": "2026-12-10T12:51:59.418573Z-2",
+    "time": "2026-12-10T12:51:59.418573Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 870,
+    "current": 871
   }
 ]
