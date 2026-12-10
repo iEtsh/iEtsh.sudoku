@@ -73710,5 +73710,49 @@
     "field": "sudokupad_solves",
     "previous": 304,
     "current": 305
+  },
+  {
+    "id": "2026-12-10T17:52:00.726069Z-0",
+    "time": "2026-12-10T17:52:00.726069Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 195,
+    "current": 200
+  },
+  {
+    "id": "2026-12-10T17:52:00.726069Z-1",
+    "time": "2026-12-10T17:52:00.726069Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 583,
+    "current": 584
+  },
+  {
+    "id": "2026-12-10T17:52:00.726069Z-2",
+    "time": "2026-12-10T17:52:00.726069Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-arithmeticmeanline",
+    "puzzleNum": 39,
+    "title": "Arithmetic Mean Line",
+    "field": "solves",
+    "previous": 54,
+    "current": 55
+  },
+  {
+    "id": "2026-12-10T17:52:00.726069Z-3",
+    "time": "2026-12-10T17:52:00.726069Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-arithmeticmeanline",
+    "puzzleNum": 39,
+    "title": "Arithmetic Mean Line",
+    "field": "sudokupad_solves",
+    "previous": 127,
+    "current": 128
   }
 ]
