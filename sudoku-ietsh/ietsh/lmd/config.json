@@ -474,11 +474,11 @@
       "stars": 2,
       "puzz": "https://sudokupad.app/evh9tt2q0i",
       "lmd": "000U86",
-      "solves": 115,
+      "solves": 116,
       "rating": "91%",
       "author_rated": false,
       "image": "images/000U86.png",
-      "sudokupad_solves": 288,
+      "sudokupad_solves": 289,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=ce639e27-51581-3030305538362d31"
     },
     {
@@ -715,5 +715,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-10T03:12:00.914190Z"
+  "last_check": "2026-12-10T03:21:54.532972Z"
 }
