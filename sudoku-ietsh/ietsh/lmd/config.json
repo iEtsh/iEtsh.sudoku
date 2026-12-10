@@ -11,7 +11,7 @@
       "puzz": "https://sudokupad.app/jt1q73i07y?setting-outlinesondigits=true",
       "lmd": "000WHG",
       "solves": 62,
-      "sudokupad_solves": 191,
+      "sudokupad_solves": 195,
       "rating": "89%",
       "image": "images/000WHG_241eae496aae.jpg",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=c98f3a1a-55398-3030305748472d31"
@@ -341,7 +341,7 @@
       "puzz": "https://sudokupad.app/tmj363gk27",
       "lmd": "000V0C",
       "solves": 88,
-      "sudokupad_solves": 304,
+      "sudokupad_solves": 305,
       "rating": "89%",
       "image": "images/000V0C.jpg",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=86d041db-52906-3030305630432d31"
@@ -730,5 +730,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-10T17:32:02.264796Z"
+  "last_check": "2026-12-10T17:41:58.148701Z"
 }

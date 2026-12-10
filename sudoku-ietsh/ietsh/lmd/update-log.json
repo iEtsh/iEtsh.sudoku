@@ -73688,5 +73688,27 @@
     "field": "rating",
     "previous": "90%",
     "current": "89%"
+  },
+  {
+    "id": "2026-12-10T17:41:58.163016Z-0",
+    "time": "2026-12-10T17:41:58.163016Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 191,
+    "current": 195
+  },
+  {
+    "id": "2026-12-10T17:41:58.163016Z-1",
+    "time": "2026-12-10T17:41:58.163016Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-origami",
+    "puzzleNum": 26,
+    "title": "Origami",
+    "field": "sudokupad_solves",
+    "previous": 304,
+    "current": 305
   }
 ]
