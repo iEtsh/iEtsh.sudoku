@@ -73116,5 +73116,71 @@
     "field": "sudokupad_solves",
     "previous": 94,
     "current": 97
+  },
+  {
+    "id": "2026-12-10T14:22:09.362169Z-0",
+    "time": "2026-12-10T14:22:09.362169Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 28,
+    "current": 32
+  },
+  {
+    "id": "2026-12-10T14:22:09.362169Z-1",
+    "time": "2026-12-10T14:22:09.362169Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 97,
+    "current": 103
+  },
+  {
+    "id": "2026-12-10T14:22:09.362169Z-2",
+    "time": "2026-12-10T14:22:09.362169Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "solves",
+    "previous": 139,
+    "current": 140
+  },
+  {
+    "id": "2026-12-10T14:22:09.362169Z-3",
+    "time": "2026-12-10T14:22:09.362169Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 577,
+    "current": 578
+  },
+  {
+    "id": "2026-12-10T14:22:09.362169Z-4",
+    "time": "2026-12-10T14:22:09.362169Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-processor",
+    "puzzleNum": 41,
+    "title": "Processor",
+    "field": "solves",
+    "previous": 17,
+    "current": 18
+  },
+  {
+    "id": "2026-12-10T14:22:09.362169Z-5",
+    "time": "2026-12-10T14:22:09.362169Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-processor",
+    "puzzleNum": 41,
+    "title": "Processor",
+    "field": "sudokupad_solves",
+    "previous": 68,
+    "current": 69
   }
 ]
