@@ -76031,5 +76031,27 @@
     "field": "sudokupad_solves",
     "previous": 386,
     "current": 387
+  },
+  {
+    "id": "2026-12-11T23:51:53.332398Z-0",
+    "time": "2026-12-11T23:51:53.332398Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-arithmeticmeanline",
+    "puzzleNum": 39,
+    "title": "Arithmetic Mean Line",
+    "field": "solves",
+    "previous": 56,
+    "current": 57
+  },
+  {
+    "id": "2026-12-11T23:51:53.332398Z-1",
+    "time": "2026-12-11T23:51:53.332398Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-arithmeticmeanline",
+    "puzzleNum": 39,
+    "title": "Arithmetic Mean Line",
+    "field": "sudokupad_solves",
+    "previous": 130,
+    "current": 131
   }
 ]

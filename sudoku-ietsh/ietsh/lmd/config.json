@@ -145,8 +145,8 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/mwo1h87xzn",
       "lmd": "000VLW",
-      "solves": 56,
-      "sudokupad_solves": 130,
+      "solves": 57,
+      "sudokupad_solves": 131,
       "rating": "96%",
       "image": "images/000VLW.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=bf02f588-53824-303030564c572d31"
@@ -730,5 +730,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-11T23:41:57.793230Z"
+  "last_check": "2026-12-11T23:51:53.313884Z"
 }
