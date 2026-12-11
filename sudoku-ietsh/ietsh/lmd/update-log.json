@@ -75305,5 +75305,16 @@
     "field": "sudokupad_solves",
     "previous": 358,
     "current": 359
+  },
+  {
+    "id": "2026-12-11T13:41:56.161983Z-0",
+    "time": "2026-12-11T13:41:56.161983Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 359,
+    "current": 360
   }
 ]
