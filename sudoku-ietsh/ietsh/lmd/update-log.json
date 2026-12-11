@@ -75492,5 +75492,16 @@
     "field": "sudokupad_solves",
     "previous": 369,
     "current": 370
+  },
+  {
+    "id": "2026-12-11T16:42:06.441234Z-0",
+    "time": "2026-12-11T16:42:06.441234Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink5",
+    "puzzleNum": 21,
+    "title": "Blink V",
+    "field": "sudokupad_solves",
+    "previous": 456,
+    "current": 457
   }
 ]
