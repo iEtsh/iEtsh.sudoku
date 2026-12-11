@@ -75811,5 +75811,27 @@
     "field": "sudokupad_solves",
     "previous": 379,
     "current": 380
+  },
+  {
+    "id": "2026-12-11T20:01:57.994743Z-0",
+    "time": "2026-12-11T20:01:57.994743Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-uncharted9",
+    "puzzleNum": 34,
+    "title": "Uncharted 9",
+    "field": "solves",
+    "previous": 122,
+    "current": 123
+  },
+  {
+    "id": "2026-12-11T20:01:57.994743Z-1",
+    "time": "2026-12-11T20:01:57.994743Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-uncharted9",
+    "puzzleNum": 34,
+    "title": "Uncharted 9",
+    "field": "sudokupad_solves",
+    "previous": 277,
+    "current": 279
   }
 ]
