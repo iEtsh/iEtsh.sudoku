@@ -75448,5 +75448,27 @@
     "field": "solves",
     "previous": 102,
     "current": 103
+  },
+  {
+    "id": "2026-12-11T16:01:57.441899Z-0",
+    "time": "2026-12-11T16:01:57.441899Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 367,
+    "current": 369
+  },
+  {
+    "id": "2026-12-11T16:01:57.441899Z-1",
+    "time": "2026-12-11T16:01:57.441899Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "solves",
+    "previous": 227,
+    "current": 228
   }
 ]
