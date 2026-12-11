@@ -75569,5 +75569,82 @@
     "field": "sudokupad_solves",
     "previous": 371,
     "current": 372
+  },
+  {
+    "id": "2026-12-11T17:32:10.659594Z-0",
+    "time": "2026-12-11T17:32:10.659594Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 105,
+    "current": 106
+  },
+  {
+    "id": "2026-12-11T17:32:10.659594Z-1",
+    "time": "2026-12-11T17:32:10.659594Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 372,
+    "current": 373
+  },
+  {
+    "id": "2026-12-11T17:32:10.659594Z-2",
+    "time": "2026-12-11T17:32:10.659594Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 891,
+    "current": 892
+  },
+  {
+    "id": "2026-12-11T17:32:10.659594Z-3",
+    "time": "2026-12-11T17:32:10.659594Z",
+    "type": "Author Rating Changed",
+    "puzzleId": "ietsh-hlabyrinth",
+    "puzzleNum": 38,
+    "title": "H Labyrinth",
+    "field": "author_rated",
+    "previous": true,
+    "current": false
+  },
+  {
+    "id": "2026-12-11T17:32:10.659594Z-4",
+    "time": "2026-12-11T17:32:10.659594Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-hlabyrinth",
+    "puzzleNum": 38,
+    "title": "H Labyrinth",
+    "field": "solves",
+    "previous": 12,
+    "current": 13
+  },
+  {
+    "id": "2026-12-11T17:32:10.659594Z-5",
+    "time": "2026-12-11T17:32:10.659594Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-hlabyrinth",
+    "puzzleNum": 38,
+    "title": "H Labyrinth",
+    "field": "sudokupad_solves",
+    "previous": 27,
+    "current": 28
+  },
+  {
+    "id": "2026-12-11T17:32:10.659594Z-6",
+    "time": "2026-12-11T17:32:10.659594Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-hlabyrinth",
+    "puzzleNum": 38,
+    "title": "H Labyrinth",
+    "field": "rating",
+    "previous": "N/A",
+    "current": "98%"
   }
 ]
