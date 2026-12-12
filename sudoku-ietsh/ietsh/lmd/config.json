@@ -220,7 +220,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/7t90zlfvf3",
       "lmd": "000VE4",
-      "solves": 123,
+      "solves": 124,
       "sudokupad_solves": 279,
       "rating": "96%",
       "image": "images/000VE4.png",
@@ -730,5 +730,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-12T23:11:56.868306Z"
+  "last_check": "2026-12-12T23:21:59.119676Z"
 }
