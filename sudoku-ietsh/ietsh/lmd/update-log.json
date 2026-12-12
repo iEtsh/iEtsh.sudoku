@@ -76416,5 +76416,16 @@
     "field": "sudokupad_solves",
     "previous": 603,
     "current": 604
+  },
+  {
+    "id": "2026-12-12T09:22:04.704536Z-0",
+    "time": "2026-12-12T09:22:04.704536Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 509,
+    "current": 510
   }
 ]
