@@ -76603,5 +76603,60 @@
     "field": "sudokupad_solves",
     "previous": 410,
     "current": 412
+  },
+  {
+    "id": "2026-12-12T14:51:52.986685Z-0",
+    "time": "2026-12-12T14:51:52.986685Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 121,
+    "current": 122
+  },
+  {
+    "id": "2026-12-12T14:51:52.986685Z-1",
+    "time": "2026-12-12T14:51:52.986685Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 412,
+    "current": 413
+  },
+  {
+    "id": "2026-12-12T14:51:52.986685Z-2",
+    "time": "2026-12-12T14:51:52.986685Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-crosscurrents2",
+    "puzzleNum": 12,
+    "title": "Crosscurrents II",
+    "field": "solves",
+    "previous": 80,
+    "current": 81
+  },
+  {
+    "id": "2026-12-12T14:51:52.986685Z-3",
+    "time": "2026-12-12T14:51:52.986685Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-crosscurrents2",
+    "puzzleNum": 12,
+    "title": "Crosscurrents II",
+    "field": "sudokupad_solves",
+    "previous": 228,
+    "current": 229
+  },
+  {
+    "id": "2026-12-12T14:51:52.986685Z-4",
+    "time": "2026-12-12T14:51:52.986685Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-crosscurrents2",
+    "puzzleNum": 12,
+    "title": "Crosscurrents II",
+    "field": "rating",
+    "previous": "84%",
+    "current": "85%"
   }
 ]
