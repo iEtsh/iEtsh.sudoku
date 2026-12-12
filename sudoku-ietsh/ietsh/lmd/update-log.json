@@ -76317,5 +76317,27 @@
     "field": "sudokupad_solves",
     "previous": 132,
     "current": 133
+  },
+  {
+    "id": "2026-12-12T06:11:53.353589Z-0",
+    "time": "2026-12-12T06:11:53.353589Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 399,
+    "current": 400
+  },
+  {
+    "id": "2026-12-12T06:11:53.353589Z-1",
+    "time": "2026-12-12T06:11:53.353589Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-arithmeticmeanline",
+    "puzzleNum": 39,
+    "title": "Arithmetic Mean Line",
+    "field": "sudokupad_solves",
+    "previous": 133,
+    "current": 134
   }
 ]
