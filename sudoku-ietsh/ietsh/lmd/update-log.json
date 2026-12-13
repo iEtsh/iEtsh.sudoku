@@ -77384,5 +77384,16 @@
     "field": "sudokupad_solves",
     "previous": 612,
     "current": 613
+  },
+  {
+    "id": "2026-12-13T14:42:05.806015Z-0",
+    "time": "2026-12-13T14:42:05.806015Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-arithmeticmeanline",
+    "puzzleNum": 39,
+    "title": "Arithmetic Mean Line",
+    "field": "sudokupad_solves",
+    "previous": 135,
+    "current": 136
   }
 ]
