@@ -77208,5 +77208,16 @@
     "field": "sudokupad_solves",
     "previous": 430,
     "current": 431
+  },
+  {
+    "id": "2026-12-13T08:22:03.862354Z-0",
+    "time": "2026-12-13T08:22:03.862354Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-asterism",
+    "puzzleNum": 30,
+    "title": "Asterism",
+    "field": "sudokupad_solves",
+    "previous": 162,
+    "current": 163
   }
 ]
