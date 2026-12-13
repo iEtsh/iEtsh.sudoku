@@ -77582,5 +77582,27 @@
     "field": "sudokupad_solves",
     "previous": 439,
     "current": 440
+  },
+  {
+    "id": "2026-12-13T19:32:01.896810Z-0",
+    "time": "2026-12-13T19:32:01.896810Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 440,
+    "current": 441
+  },
+  {
+    "id": "2026-12-13T19:32:01.896810Z-1",
+    "time": "2026-12-13T19:32:01.896810Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-coin",
+    "puzzleNum": 25,
+    "title": "Coin",
+    "field": "sudokupad_solves",
+    "previous": 1733,
+    "current": 1734
   }
 ]
