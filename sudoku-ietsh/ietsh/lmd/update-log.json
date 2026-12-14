@@ -78124,5 +78124,27 @@
     "field": "sudokupad_solves",
     "previous": 25,
     "current": 28
+  },
+  {
+    "id": "2026-12-14T10:02:01.269460Z-0",
+    "time": "2026-12-14T10:02:01.269460Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "solves",
+    "previous": 12,
+    "current": 13
+  },
+  {
+    "id": "2026-12-14T10:02:01.269460Z-1",
+    "time": "2026-12-14T10:02:01.269460Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 28,
+    "current": 29
   }
 ]
