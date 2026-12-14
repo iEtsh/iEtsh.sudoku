@@ -77893,5 +77893,27 @@
       "image": "images/000WJX_6bbc20729930.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=bb5589c2-55506-303030574a582d31"
     }
+  },
+  {
+    "id": "2026-12-14T08:22:07.594990Z-0",
+    "time": "2026-12-14T08:22:07.594990Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 1,
+    "current": 2
+  },
+  {
+    "id": "2026-12-14T08:22:07.594990Z-1",
+    "time": "2026-12-14T08:22:07.594990Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 923,
+    "current": 924
   }
 ]
