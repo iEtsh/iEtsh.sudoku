@@ -78289,5 +78289,60 @@
     "field": "sudokupad_solves",
     "previous": 40,
     "current": 41
+  },
+  {
+    "id": "2026-12-14T11:52:02.320215Z-0",
+    "time": "2026-12-14T11:52:02.320215Z",
+    "type": "Author Rating Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "author_rated",
+    "previous": true,
+    "current": false
+  },
+  {
+    "id": "2026-12-14T11:52:02.320215Z-1",
+    "time": "2026-12-14T11:52:02.320215Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "solves",
+    "previous": 16,
+    "current": 17
+  },
+  {
+    "id": "2026-12-14T11:52:02.320215Z-2",
+    "time": "2026-12-14T11:52:02.320215Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 41,
+    "current": 44
+  },
+  {
+    "id": "2026-12-14T11:52:02.320215Z-3",
+    "time": "2026-12-14T11:52:02.320215Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "rating",
+    "previous": "N/A",
+    "current": "80%"
+  },
+  {
+    "id": "2026-12-14T11:52:02.320215Z-4",
+    "time": "2026-12-14T11:52:02.320215Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 619,
+    "current": 620
   }
 ]
