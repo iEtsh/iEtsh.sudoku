@@ -77959,5 +77959,49 @@
     "field": "sudokupad_solves",
     "previous": 6,
     "current": 10
+  },
+  {
+    "id": "2026-12-14T08:52:04.078266Z-0",
+    "time": "2026-12-14T08:52:04.078266Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "solves",
+    "previous": 4,
+    "current": 6
+  },
+  {
+    "id": "2026-12-14T08:52:04.078266Z-1",
+    "time": "2026-12-14T08:52:04.078266Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 10,
+    "current": 14
+  },
+  {
+    "id": "2026-12-14T08:52:04.078266Z-2",
+    "time": "2026-12-14T08:52:04.078266Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 454,
+    "current": 455
+  },
+  {
+    "id": "2026-12-14T08:52:04.078266Z-3",
+    "time": "2026-12-14T08:52:04.078266Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 924,
+    "current": 925
   }
 ]
