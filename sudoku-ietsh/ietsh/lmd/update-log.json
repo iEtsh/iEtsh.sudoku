@@ -78047,5 +78047,16 @@
     "field": "rating",
     "previous": "90%",
     "current": "89%"
+  },
+  {
+    "id": "2026-12-14T09:12:01.993034Z-0",
+    "time": "2026-12-14T09:12:01.993034Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "solves",
+    "previous": 8,
+    "current": 9
   }
 ]
