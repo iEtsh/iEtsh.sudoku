@@ -79598,5 +79598,27 @@
     "field": "sudokupad_solves",
     "previous": 1295,
     "current": 1296
+  },
+  {
+    "id": "2026-12-14T23:52:03.548301Z-0",
+    "time": "2026-12-14T23:52:03.548301Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 167,
+    "current": 168
+  },
+  {
+    "id": "2026-12-14T23:52:03.548301Z-1",
+    "time": "2026-12-14T23:52:03.548301Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 926,
+    "current": 927
   }
 ]
