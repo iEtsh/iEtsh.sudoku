@@ -79422,5 +79422,27 @@
     "field": "sudokupad_solves",
     "previous": 461,
     "current": 462
+  },
+  {
+    "id": "2026-12-14T21:32:05.639051Z-0",
+    "time": "2026-12-14T21:32:05.639051Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 148,
+    "current": 149
+  },
+  {
+    "id": "2026-12-14T21:32:05.639051Z-1",
+    "time": "2026-12-14T21:32:05.639051Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 511,
+    "current": 512
   }
 ]
