@@ -77868,5 +77868,30 @@
     "field": "sudokupad_solves",
     "previous": 453,
     "current": 454
+  },
+  {
+    "id": "2026-12-14T08:02:27.881320Z-0",
+    "time": "2026-12-14T08:02:27.881320Z",
+    "type": "Puzzle Added",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": null,
+    "previous": null,
+    "current": {
+      "num": 49,
+      "id": "ietsh-tripropeller",
+      "title": "Tripropeller",
+      "date": "14. December 2026, 09:00",
+      "stars": 2,
+      "author_rated": true,
+      "puzz": "https://sudokupad.app/aqwpwhneau",
+      "lmd": "000WJX",
+      "solves": 0,
+      "sudokupad_solves": 1,
+      "rating": "N/A",
+      "image": "images/000WJX_6bbc20729930.png",
+      "image_source": "https://logic-masters.de/Dateien/bild.php?data=bb5589c2-55506-303030574a582d31"
+    }
   }
 ]
