@@ -6,12 +6,12 @@
       "id": "ietsh-tripropeller",
       "title": "Tripropeller",
       "date": "14. December 2026, 09:00",
-      "stars": 2,
+      "stars": 1,
       "author_rated": false,
       "puzz": "https://sudokupad.app/aqwpwhneau",
       "lmd": "000WJX",
-      "solves": 17,
-      "sudokupad_solves": 46,
+      "solves": 18,
+      "sudokupad_solves": 48,
       "rating": "80%",
       "image": "images/000WJX_6bbc20729930.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=bb5589c2-55506-303030574a582d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-14T12:02:11.121144Z"
+  "last_check": "2026-12-14T12:11:59.365226Z"
 }
