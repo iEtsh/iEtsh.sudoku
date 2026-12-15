@@ -80599,5 +80599,49 @@
     "field": "sudokupad_solves",
     "previous": 207,
     "current": 208
+  },
+  {
+    "id": "2026-12-15T18:52:01.188079Z-0",
+    "time": "2026-12-15T18:52:01.188079Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "solves",
+    "previous": 63,
+    "current": 64
+  },
+  {
+    "id": "2026-12-15T18:52:01.188079Z-1",
+    "time": "2026-12-15T18:52:01.188079Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 208,
+    "current": 209
+  },
+  {
+    "id": "2026-12-15T18:52:01.188079Z-2",
+    "time": "2026-12-15T18:52:01.188079Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-uncharted12",
+    "puzzleNum": 36,
+    "title": "Uncharted 12",
+    "field": "solves",
+    "previous": 39,
+    "current": 40
+  },
+  {
+    "id": "2026-12-15T18:52:01.188079Z-3",
+    "time": "2026-12-15T18:52:01.188079Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-uncharted12",
+    "puzzleNum": 36,
+    "title": "Uncharted 12",
+    "field": "sudokupad_solves",
+    "previous": 78,
+    "current": 79
   }
 ]
