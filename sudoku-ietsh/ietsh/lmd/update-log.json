@@ -79873,5 +79873,27 @@
     "field": "sudokupad_solves",
     "previous": 183,
     "current": 184
+  },
+  {
+    "id": "2026-12-15T06:02:13.138541Z-0",
+    "time": "2026-12-15T06:02:13.138541Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 184,
+    "current": 185
+  },
+  {
+    "id": "2026-12-15T06:02:13.138541Z-1",
+    "time": "2026-12-15T06:02:13.138541Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-policeii",
+    "puzzleNum": 45,
+    "title": "Police II",
+    "field": "sudokupad_solves",
+    "previous": 125,
+    "current": 126
   }
 ]
