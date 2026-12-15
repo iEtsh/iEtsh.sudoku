@@ -11,7 +11,7 @@
       "puzz": "https://sudokupad.app/aqwpwhneau",
       "lmd": "000WJX",
       "solves": 50,
-      "sudokupad_solves": 176,
+      "sudokupad_solves": 177,
       "rating": "88%",
       "image": "images/000WJX_6bbc20729930.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=bb5589c2-55506-303030574a582d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-15T02:12:02.114775Z"
+  "last_check": "2026-12-15T02:21:59.235333Z"
 }
