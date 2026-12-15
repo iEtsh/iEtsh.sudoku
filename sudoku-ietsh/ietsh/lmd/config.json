@@ -478,7 +478,7 @@
       "rating": "86%",
       "author_rated": false,
       "image": "images/000UCQ.png",
-      "sudokupad_solves": 257,
+      "sudokupad_solves": 258,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=16a3871c-51807-3030305543512d31"
     },
     {
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-15T16:42:04.761040Z"
+  "last_check": "2026-12-15T16:51:58.939374Z"
 }
