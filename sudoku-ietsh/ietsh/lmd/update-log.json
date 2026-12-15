@@ -80016,5 +80016,38 @@
     "field": "sudokupad_solves",
     "previous": 191,
     "current": 192
+  },
+  {
+    "id": "2026-12-15T08:12:12.605536Z-0",
+    "time": "2026-12-15T08:12:12.605536Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-asterism",
+    "puzzleNum": 30,
+    "title": "Asterism",
+    "field": "solves",
+    "previous": 56,
+    "current": 57
+  },
+  {
+    "id": "2026-12-15T08:12:12.605536Z-1",
+    "time": "2026-12-15T08:12:12.605536Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-asterism",
+    "puzzleNum": 30,
+    "title": "Asterism",
+    "field": "sudokupad_solves",
+    "previous": 163,
+    "current": 164
+  },
+  {
+    "id": "2026-12-15T08:12:12.605536Z-2",
+    "time": "2026-12-15T08:12:12.605536Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-asterism",
+    "puzzleNum": 30,
+    "title": "Asterism",
+    "field": "rating",
+    "previous": "87%",
+    "current": "86%"
   }
 ]

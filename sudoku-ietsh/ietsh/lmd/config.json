@@ -295,9 +295,9 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/69wareo01v",
       "lmd": "000V8X",
-      "solves": 56,
-      "sudokupad_solves": 163,
-      "rating": "87%",
+      "solves": 57,
+      "sudokupad_solves": 164,
+      "rating": "86%",
       "image": "images/000V8X.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=0575cf7a-53266-3030305638582d31"
     },
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-15T08:02:04.632086Z"
+  "last_check": "2026-12-15T08:12:12.590759Z"
 }
