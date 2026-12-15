@@ -80522,5 +80522,49 @@
     "field": "sudokupad_solves",
     "previous": 1735,
     "current": 1736
+  },
+  {
+    "id": "2026-12-15T17:52:02.634040Z-0",
+    "time": "2026-12-15T17:52:02.634040Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 141,
+    "current": 142
+  },
+  {
+    "id": "2026-12-15T17:52:02.634040Z-1",
+    "time": "2026-12-15T17:52:02.634040Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 471,
+    "current": 472
+  },
+  {
+    "id": "2026-12-15T17:52:02.634040Z-2",
+    "time": "2026-12-15T17:52:02.634040Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "solves",
+    "previous": 158,
+    "current": 159
+  },
+  {
+    "id": "2026-12-15T17:52:02.634040Z-3",
+    "time": "2026-12-15T17:52:02.634040Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "sudokupad_solves",
+    "previous": 1296,
+    "current": 1297
   }
 ]
