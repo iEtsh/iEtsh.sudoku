@@ -80236,5 +80236,38 @@
     "field": "sudokupad_solves",
     "previous": 200,
     "current": 201
+  },
+  {
+    "id": "2026-12-15T14:12:02.741323Z-0",
+    "time": "2026-12-15T14:12:02.741323Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "solves",
+    "previous": 59,
+    "current": 60
+  },
+  {
+    "id": "2026-12-15T14:12:02.741323Z-1",
+    "time": "2026-12-15T14:12:02.741323Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 201,
+    "current": 202
+  },
+  {
+    "id": "2026-12-15T14:12:02.741323Z-2",
+    "time": "2026-12-15T14:12:02.741323Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "rating",
+    "previous": "89%",
+    "current": "88%"
   }
 ]
