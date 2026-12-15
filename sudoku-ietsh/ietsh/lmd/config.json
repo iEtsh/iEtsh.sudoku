@@ -281,7 +281,7 @@
       "puzz": "https://sudokupad.app/syuuh239xm",
       "lmd": "000VA7",
       "solves": 38,
-      "sudokupad_solves": 96,
+      "sudokupad_solves": 97,
       "rating": "91%",
       "image": "images/000VA7.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=475c868e-53345-3030305641372d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-15T05:22:02.751974Z"
+  "last_check": "2026-12-15T05:32:04.019653Z"
 }
