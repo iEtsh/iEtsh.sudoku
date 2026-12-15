@@ -10,8 +10,8 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/aqwpwhneau",
       "lmd": "000WJX",
-      "solves": 50,
-      "sudokupad_solves": 181,
+      "solves": 51,
+      "sudokupad_solves": 182,
       "rating": "88%",
       "image": "images/000WJX_6bbc20729930.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=bb5589c2-55506-303030574a582d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-15T04:32:09.470380Z"
+  "last_check": "2026-12-15T04:42:02.294637Z"
 }
