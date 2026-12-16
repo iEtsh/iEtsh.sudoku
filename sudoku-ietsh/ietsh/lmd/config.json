@@ -625,11 +625,11 @@
       "stars": 3,
       "puzz": "https://sudokupad.app/cn1x8tx9xy",
       "lmd": "000SR0",
-      "solves": 60,
+      "solves": 61,
       "rating": "83%",
       "author_rated": false,
       "image": "images/000SR0_9f3bd44002e9.png",
-      "sudokupad_solves": 142,
+      "sudokupad_solves": 143,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=98d135f2-48815-3030305352302d31",
       "image_page_version": "10. Mai 2026, 16:58"
     },
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-16T11:12:02.997082Z"
+  "last_check": "2026-12-16T11:21:57.346563Z"
 }

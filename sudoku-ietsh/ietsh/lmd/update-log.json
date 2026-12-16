@@ -81006,5 +81006,27 @@
     "field": "solves",
     "previous": 169,
     "current": 170
+  },
+  {
+    "id": "2026-12-16T11:21:57.361744Z-0",
+    "time": "2026-12-16T11:21:57.361744Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-16s",
+    "puzzleNum": 8,
+    "title": "16s",
+    "field": "solves",
+    "previous": 60,
+    "current": 61
+  },
+  {
+    "id": "2026-12-16T11:21:57.361744Z-1",
+    "time": "2026-12-16T11:21:57.361744Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-16s",
+    "puzzleNum": 8,
+    "title": "16s",
+    "field": "sudokupad_solves",
+    "previous": 142,
+    "current": 143
   }
 ]
