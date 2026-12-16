@@ -80962,5 +80962,49 @@
     "field": "solves",
     "previous": 67,
     "current": 68
+  },
+  {
+    "id": "2026-12-16T11:02:26.117406Z-0",
+    "time": "2026-12-16T11:02:26.117406Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink5",
+    "puzzleNum": 21,
+    "title": "Blink V",
+    "field": "solves",
+    "previous": 212,
+    "current": 213
+  },
+  {
+    "id": "2026-12-16T11:02:26.117406Z-1",
+    "time": "2026-12-16T11:02:26.117406Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink3",
+    "puzzleNum": 19,
+    "title": "Blink III",
+    "field": "solves",
+    "previous": 166,
+    "current": 167
+  },
+  {
+    "id": "2026-12-16T11:02:26.117406Z-2",
+    "time": "2026-12-16T11:02:26.117406Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink2",
+    "puzzleNum": 18,
+    "title": "Blink II",
+    "field": "solves",
+    "previous": 112,
+    "current": 113
+  },
+  {
+    "id": "2026-12-16T11:02:26.117406Z-3",
+    "time": "2026-12-16T11:02:26.117406Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink",
+    "puzzleNum": 15,
+    "title": "Blink",
+    "field": "solves",
+    "previous": 169,
+    "current": 170
   }
 ]

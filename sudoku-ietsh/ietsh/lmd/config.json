@@ -429,7 +429,7 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/ujqcxri2fz",
       "lmd": "000UFX",
-      "solves": 212,
+      "solves": 213,
       "rating": "66%",
       "author_rated": false,
       "image": "images/000UFX.jpg",
@@ -459,7 +459,7 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/505e2zbaw0",
       "lmd": "000UDT",
-      "solves": 166,
+      "solves": 167,
       "rating": "79%",
       "author_rated": false,
       "image": "images/000UDT.png",
@@ -474,7 +474,7 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/q4yzi1h1e6",
       "lmd": "000UCQ",
-      "solves": 112,
+      "solves": 113,
       "rating": "86%",
       "author_rated": false,
       "image": "images/000UCQ.png",
@@ -519,7 +519,7 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/cfrqw6red1",
       "lmd": "000U75",
-      "solves": 169,
+      "solves": 170,
       "rating": "80%",
       "author_rated": false,
       "image": "images/000U75.png",
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-16T10:52:02.613824Z"
+  "last_check": "2026-12-16T11:02:26.104635Z"
 }
