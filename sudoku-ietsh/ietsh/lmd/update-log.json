@@ -81259,5 +81259,16 @@
     "field": "rating",
     "previous": "86%",
     "current": "87%"
+  },
+  {
+    "id": "2026-12-16T19:42:20.726425Z-0",
+    "time": "2026-12-16T19:42:20.726425Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 513,
+    "current": 514
   }
 ]
