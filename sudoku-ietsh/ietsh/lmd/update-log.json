@@ -81292,5 +81292,16 @@
     "field": "sudokupad_solves",
     "previous": 1737,
     "current": 1738
+  },
+  {
+    "id": "2026-12-16T22:51:56.782716Z-0",
+    "time": "2026-12-16T22:51:56.782716Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "sudokupad_solves",
+    "previous": 1298,
+    "current": 1299
   }
 ]
