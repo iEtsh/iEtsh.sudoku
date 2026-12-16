@@ -81116,5 +81116,27 @@
     "field": "sudokupad_solves",
     "previous": 938,
     "current": 939
+  },
+  {
+    "id": "2026-12-16T17:22:04.545125Z-0",
+    "time": "2026-12-16T17:22:04.545125Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 226,
+    "current": 227
+  },
+  {
+    "id": "2026-12-16T17:22:04.545125Z-1",
+    "time": "2026-12-16T17:22:04.545125Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-arithmeticmeanline",
+    "puzzleNum": 39,
+    "title": "Arithmetic Mean Line",
+    "field": "sudokupad_solves",
+    "previous": 137,
+    "current": 138
   }
 ]
