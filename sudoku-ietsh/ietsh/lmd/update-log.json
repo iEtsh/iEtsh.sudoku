@@ -81050,5 +81050,16 @@
     "field": "solves",
     "previous": 150,
     "current": 151
+  },
+  {
+    "id": "2026-12-16T14:02:02.279797Z-0",
+    "time": "2026-12-16T14:02:02.279797Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-nocontact",
+    "puzzleNum": 6,
+    "title": "No-Contact",
+    "field": "sudokupad_solves",
+    "previous": 201,
+    "current": 202
   }
 ]
