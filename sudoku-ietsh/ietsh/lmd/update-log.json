@@ -81424,5 +81424,16 @@
     "field": "sudokupad_solves",
     "previous": 8,
     "current": 9
+  },
+  {
+    "id": "2026-12-17T07:02:06.048594Z-0",
+    "time": "2026-12-17T07:02:06.048594Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-clasico",
+    "puzzleNum": 40,
+    "title": "Clasico",
+    "field": "solves",
+    "previous": 8,
+    "current": 9
   }
 ]
