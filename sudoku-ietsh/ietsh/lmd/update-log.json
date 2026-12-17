@@ -81611,5 +81611,38 @@
     "field": "sudokupad_solves",
     "previous": 232,
     "current": 233
+  },
+  {
+    "id": "2026-12-17T21:02:13.395559Z-0",
+    "time": "2026-12-17T21:02:13.395559Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-harrypotter2chamberofsecretstheserpentkingbasilisk",
+    "puzzleNum": 43,
+    "title": "Harry Potter 2: Chamber of Secrets – The Serpent King: Basilisk!",
+    "field": "solves",
+    "previous": 35,
+    "current": 36
+  },
+  {
+    "id": "2026-12-17T21:02:13.395559Z-1",
+    "time": "2026-12-17T21:02:13.395559Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-harrypotter2chamberofsecretstheserpentkingbasilisk",
+    "puzzleNum": 43,
+    "title": "Harry Potter 2: Chamber of Secrets – The Serpent King: Basilisk!",
+    "field": "sudokupad_solves",
+    "previous": 83,
+    "current": 84
+  },
+  {
+    "id": "2026-12-17T21:02:13.395559Z-2",
+    "time": "2026-12-17T21:02:13.395559Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-harrypotter2chamberofsecretstheserpentkingbasilisk",
+    "puzzleNum": 43,
+    "title": "Harry Potter 2: Chamber of Secrets – The Serpent King: Basilisk!",
+    "field": "rating",
+    "previous": "86%",
+    "current": "87%"
   }
 ]
