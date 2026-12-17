@@ -146,7 +146,7 @@
       "puzz": "https://sudokupad.app/6kvciykt3t?setting-outlinesondigits=true",
       "lmd": "000VOS",
       "solves": 8,
-      "sudokupad_solves": 8,
+      "sudokupad_solves": 9,
       "rating": "N/A",
       "image": "images/000VOS.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=66f64742-53960-303030564f532d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-17T06:42:03.452692Z"
+  "last_check": "2026-12-17T06:52:28.127887Z"
 }

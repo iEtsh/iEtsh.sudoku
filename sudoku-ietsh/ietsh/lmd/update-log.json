@@ -81413,5 +81413,16 @@
     "field": "sudokupad_solves",
     "previous": 941,
     "current": 942
+  },
+  {
+    "id": "2026-12-17T06:52:28.140518Z-0",
+    "time": "2026-12-17T06:52:28.140518Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-clasico",
+    "puzzleNum": 40,
+    "title": "Clasico",
+    "field": "sudokupad_solves",
+    "previous": 8,
+    "current": 9
   }
 ]
