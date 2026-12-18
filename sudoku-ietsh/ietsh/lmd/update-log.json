@@ -81820,5 +81820,16 @@
     "field": "sudokupad_solves",
     "previous": 627,
     "current": 628
+  },
+  {
+    "id": "2026-12-18T05:32:12.521800Z-0",
+    "time": "2026-12-18T05:32:12.521800Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink4",
+    "puzzleNum": 20,
+    "title": "Blink IV",
+    "field": "sudokupad_solves",
+    "previous": 593,
+    "current": 594
   }
 ]
