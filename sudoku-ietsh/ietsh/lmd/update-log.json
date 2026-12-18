@@ -82810,5 +82810,82 @@
     "field": "sudokupad_solves",
     "previous": 676,
     "current": 679
+  },
+  {
+    "id": "2026-12-18T18:22:02.116845Z-0",
+    "time": "2026-12-18T18:22:02.116845Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-uncharted12",
+    "puzzleNum": 36,
+    "title": "Uncharted 12",
+    "field": "sudokupad_solves",
+    "previous": 79,
+    "current": 80
+  },
+  {
+    "id": "2026-12-18T18:22:02.116845Z-1",
+    "time": "2026-12-18T18:22:02.116845Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink4",
+    "puzzleNum": 20,
+    "title": "Blink IV",
+    "field": "sudokupad_solves",
+    "previous": 594,
+    "current": 595
+  },
+  {
+    "id": "2026-12-18T18:22:02.116845Z-2",
+    "time": "2026-12-18T18:22:02.116845Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink3",
+    "puzzleNum": 19,
+    "title": "Blink III",
+    "field": "solves",
+    "previous": 167,
+    "current": 168
+  },
+  {
+    "id": "2026-12-18T18:22:02.116845Z-3",
+    "time": "2026-12-18T18:22:02.116845Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink3",
+    "puzzleNum": 19,
+    "title": "Blink III",
+    "field": "sudokupad_solves",
+    "previous": 347,
+    "current": 348
+  },
+  {
+    "id": "2026-12-18T18:22:02.116845Z-4",
+    "time": "2026-12-18T18:22:02.116845Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink2",
+    "puzzleNum": 18,
+    "title": "Blink II",
+    "field": "solves",
+    "previous": 113,
+    "current": 114
+  },
+  {
+    "id": "2026-12-18T18:22:02.116845Z-5",
+    "time": "2026-12-18T18:22:02.116845Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink2",
+    "puzzleNum": 18,
+    "title": "Blink II",
+    "field": "sudokupad_solves",
+    "previous": 258,
+    "current": 259
+  },
+  {
+    "id": "2026-12-18T18:22:02.116845Z-6",
+    "time": "2026-12-18T18:22:02.116845Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-blink2",
+    "puzzleNum": 18,
+    "title": "Blink II",
+    "field": "rating",
+    "previous": "86%",
+    "current": "84%"
   }
 ]
