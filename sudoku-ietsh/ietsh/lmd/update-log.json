@@ -82205,5 +82205,38 @@
     "field": "sudokupad_solves",
     "previous": 514,
     "current": 515
+  },
+  {
+    "id": "2026-12-18T10:32:17.858375Z-0",
+    "time": "2026-12-18T10:32:17.858375Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 555,
+    "current": 558
+  },
+  {
+    "id": "2026-12-18T10:32:17.858375Z-1",
+    "time": "2026-12-18T10:32:17.858375Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots4",
+    "puzzleNum": 17,
+    "title": "Vibrant Spots IV",
+    "field": "solves",
+    "previous": 68,
+    "current": 69
+  },
+  {
+    "id": "2026-12-18T10:32:17.858375Z-2",
+    "time": "2026-12-18T10:32:17.858375Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots4",
+    "puzzleNum": 17,
+    "title": "Vibrant Spots IV",
+    "field": "sudokupad_solves",
+    "previous": 122,
+    "current": 123
   }
 ]
