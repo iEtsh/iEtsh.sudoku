@@ -55,7 +55,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/1bs4gc1spt",
       "lmd": "000WE7",
-      "solves": 235,
+      "solves": 236,
       "sudokupad_solves": 951,
       "rating": "91%",
       "image": "images/000WE7_9e958067b066.png",
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-18T02:22:08.266769Z"
+  "last_check": "2026-12-18T02:32:10.247984Z"
 }
