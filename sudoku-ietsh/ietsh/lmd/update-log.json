@@ -82491,5 +82491,27 @@
     "field": "sudokupad_solves",
     "previous": 628,
     "current": 629
+  },
+  {
+    "id": "2026-12-18T14:52:01.740941Z-0",
+    "time": "2026-12-18T14:52:01.740941Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 236,
+    "current": 237
+  },
+  {
+    "id": "2026-12-18T14:52:01.740941Z-1",
+    "time": "2026-12-18T14:52:01.740941Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 629,
+    "current": 630
   }
 ]
