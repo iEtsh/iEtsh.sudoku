@@ -81743,5 +81743,27 @@
     "field": "sudokupad_solves",
     "previous": 161,
     "current": 162
+  },
+  {
+    "id": "2026-12-18T03:22:01.302910Z-0",
+    "time": "2026-12-18T03:22:01.302910Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-origami",
+    "puzzleNum": 26,
+    "title": "Origami",
+    "field": "sudokupad_solves",
+    "previous": 307,
+    "current": 308
+  },
+  {
+    "id": "2026-12-18T03:22:01.302910Z-1",
+    "time": "2026-12-18T03:22:01.302910Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "solves",
+    "previous": 61,
+    "current": 62
   }
 ]
