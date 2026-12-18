@@ -82744,5 +82744,49 @@
     "field": "sudokupad_solves",
     "previous": 673,
     "current": 674
+  },
+  {
+    "id": "2026-12-18T17:52:30.455128Z-0",
+    "time": "2026-12-18T17:52:30.455128Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 674,
+    "current": 676
+  },
+  {
+    "id": "2026-12-18T17:52:30.455128Z-1",
+    "time": "2026-12-18T17:52:30.455128Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspotsviii",
+    "puzzleNum": 31,
+    "title": "Vibrant Spots VIII",
+    "field": "sudokupad_solves",
+    "previous": 97,
+    "current": 98
+  },
+  {
+    "id": "2026-12-18T17:52:30.455128Z-2",
+    "time": "2026-12-18T17:52:30.455128Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-coin",
+    "puzzleNum": 25,
+    "title": "Coin",
+    "field": "solves",
+    "previous": 159,
+    "current": 160
+  },
+  {
+    "id": "2026-12-18T17:52:30.455128Z-3",
+    "time": "2026-12-18T17:52:30.455128Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-coin",
+    "puzzleNum": 25,
+    "title": "Coin",
+    "field": "sudokupad_solves",
+    "previous": 1739,
+    "current": 1740
   }
 ]
