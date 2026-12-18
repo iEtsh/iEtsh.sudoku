@@ -82656,5 +82656,27 @@
     "field": "sudokupad_solves",
     "previous": 319,
     "current": 320
+  },
+  {
+    "id": "2026-12-18T16:52:05.286025Z-0",
+    "time": "2026-12-18T16:52:05.286025Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 658,
+    "current": 662
+  },
+  {
+    "id": "2026-12-18T16:52:05.286025Z-1",
+    "time": "2026-12-18T16:52:05.286025Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink4",
+    "puzzleNum": 20,
+    "title": "Blink IV",
+    "field": "solves",
+    "previous": 219,
+    "current": 220
   }
 ]
