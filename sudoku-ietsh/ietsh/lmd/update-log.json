@@ -81941,5 +81941,38 @@
     "field": "sudokupad_solves",
     "previous": 503,
     "current": 509
+  },
+  {
+    "id": "2026-12-18T07:42:09.513481Z-0",
+    "time": "2026-12-18T07:42:09.513481Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 509,
+    "current": 514
+  },
+  {
+    "id": "2026-12-18T07:42:09.513481Z-1",
+    "time": "2026-12-18T07:42:09.513481Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots7",
+    "puzzleNum": 24,
+    "title": "Vibrant Spots VII - Special Edition",
+    "field": "solves",
+    "previous": 96,
+    "current": 97
+  },
+  {
+    "id": "2026-12-18T07:42:09.513481Z-2",
+    "time": "2026-12-18T07:42:09.513481Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots7",
+    "puzzleNum": 24,
+    "title": "Vibrant Spots VII - Special Edition",
+    "field": "sudokupad_solves",
+    "previous": 206,
+    "current": 207
   }
 ]
