@@ -82788,5 +82788,16 @@
     "field": "sudokupad_solves",
     "previous": 1739,
     "current": 1740
+  },
+  {
+    "id": "2026-12-18T18:02:17.813117Z-0",
+    "time": "2026-12-18T18:02:17.813117Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-uncharted9",
+    "puzzleNum": 34,
+    "title": "Uncharted 9",
+    "field": "sudokupad_solves",
+    "previous": 279,
+    "current": 280
   }
 ]
