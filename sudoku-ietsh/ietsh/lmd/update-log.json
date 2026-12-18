@@ -82194,5 +82194,16 @@
     "field": "sudokupad_solves",
     "previous": 551,
     "current": 555
+  },
+  {
+    "id": "2026-12-18T10:22:19.660734Z-0",
+    "time": "2026-12-18T10:22:19.660734Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 514,
+    "current": 515
   }
 ]
