@@ -82887,5 +82887,27 @@
     "field": "rating",
     "previous": "86%",
     "current": "84%"
+  },
+  {
+    "id": "2026-12-18T18:32:13.111128Z-0",
+    "time": "2026-12-18T18:32:13.111128Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink4",
+    "puzzleNum": 20,
+    "title": "Blink IV",
+    "field": "solves",
+    "previous": 220,
+    "current": 221
+  },
+  {
+    "id": "2026-12-18T18:32:13.111128Z-1",
+    "time": "2026-12-18T18:32:13.111128Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-blink4",
+    "puzzleNum": 20,
+    "title": "Blink IV",
+    "field": "rating",
+    "previous": "85%",
+    "current": "86%"
   }
 ]
