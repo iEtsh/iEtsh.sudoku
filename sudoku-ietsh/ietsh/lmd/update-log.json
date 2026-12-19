@@ -83745,5 +83745,27 @@
     "field": "sudokupad_solves",
     "previous": 516,
     "current": 517
+  },
+  {
+    "id": "2026-12-19T17:32:19.344587Z-0",
+    "time": "2026-12-19T17:32:19.344587Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 632,
+    "current": 633
+  },
+  {
+    "id": "2026-12-19T17:32:19.344587Z-1",
+    "time": "2026-12-19T17:32:19.344587Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots6",
+    "puzzleNum": 23,
+    "title": "Vibrant Spots VI - Special Edition",
+    "field": "sudokupad_solves",
+    "previous": 355,
+    "current": 356
   }
 ]
