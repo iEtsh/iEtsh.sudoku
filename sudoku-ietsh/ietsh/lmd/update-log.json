@@ -83943,5 +83943,49 @@
     "field": "sudokupad_solves",
     "previous": 1740,
     "current": 1741
+  },
+  {
+    "id": "2026-12-19T23:22:02.811746Z-0",
+    "time": "2026-12-19T23:22:02.811746Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 147,
+    "current": 148
+  },
+  {
+    "id": "2026-12-19T23:22:02.811746Z-1",
+    "time": "2026-12-19T23:22:02.811746Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-13novembermybirthday",
+    "puzzleNum": 44,
+    "title": "13 NOVEMBER: My Birthday",
+    "field": "sudokupad_solves",
+    "previous": 14,
+    "current": 15
+  },
+  {
+    "id": "2026-12-19T23:22:02.811746Z-2",
+    "time": "2026-12-19T23:22:02.811746Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink5",
+    "puzzleNum": 21,
+    "title": "Blink V",
+    "field": "solves",
+    "previous": 213,
+    "current": 214
+  },
+  {
+    "id": "2026-12-19T23:22:02.811746Z-3",
+    "time": "2026-12-19T23:22:02.811746Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink5",
+    "puzzleNum": 21,
+    "title": "Blink V",
+    "field": "sudokupad_solves",
+    "previous": 461,
+    "current": 462
   }
 ]
