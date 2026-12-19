@@ -83833,5 +83833,49 @@
     "field": "sudokupad_solves",
     "previous": 280,
     "current": 281
+  },
+  {
+    "id": "2026-12-19T20:32:14.083110Z-0",
+    "time": "2026-12-19T20:32:14.083110Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 755,
+    "current": 756
+  },
+  {
+    "id": "2026-12-19T20:32:14.083110Z-1",
+    "time": "2026-12-19T20:32:14.083110Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-uncharted12",
+    "puzzleNum": 36,
+    "title": "Uncharted 12",
+    "field": "solves",
+    "previous": 40,
+    "current": 41
+  },
+  {
+    "id": "2026-12-19T20:32:14.083110Z-2",
+    "time": "2026-12-19T20:32:14.083110Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-uncharted9",
+    "puzzleNum": 34,
+    "title": "Uncharted 9",
+    "field": "solves",
+    "previous": 124,
+    "current": 125
+  },
+  {
+    "id": "2026-12-19T20:32:14.083110Z-3",
+    "time": "2026-12-19T20:32:14.083110Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "sudokupad_solves",
+    "previous": 1300,
+    "current": 1301
   }
 ]
