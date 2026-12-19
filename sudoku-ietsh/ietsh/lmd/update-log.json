@@ -83723,5 +83723,27 @@
     "field": "sudokupad_solves",
     "previous": 749,
     "current": 750
+  },
+  {
+    "id": "2026-12-19T17:12:06.992929Z-0",
+    "time": "2026-12-19T17:12:06.992929Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 750,
+    "current": 751
+  },
+  {
+    "id": "2026-12-19T17:12:06.992929Z-1",
+    "time": "2026-12-19T17:12:06.992929Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-itshouldwork",
+    "puzzleNum": 1,
+    "title": "The \"It Should Work\" Framework",
+    "field": "sudokupad_solves",
+    "previous": 516,
+    "current": 517
   }
 ]
