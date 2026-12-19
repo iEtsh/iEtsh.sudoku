@@ -25,8 +25,8 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/jt1q73i07y?setting-outlinesondigits=true",
       "lmd": "000WHG",
-      "solves": 146,
-      "sudokupad_solves": 744,
+      "solves": 147,
+      "sudokupad_solves": 745,
       "rating": "89%",
       "image": "images/000WHG_241eae496aae.jpg",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=c98f3a1a-55398-3030305748472d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-19T16:02:13.435714Z"
+  "last_check": "2026-12-19T16:12:04.636817Z"
 }
