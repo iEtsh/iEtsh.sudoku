@@ -83272,5 +83272,27 @@
     "field": "sudokupad_solves",
     "previous": 722,
     "current": 723
+  },
+  {
+    "id": "2026-12-19T03:22:04.728884Z-0",
+    "time": "2026-12-19T03:22:04.728884Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 723,
+    "current": 724
+  },
+  {
+    "id": "2026-12-19T03:22:04.728884Z-1",
+    "time": "2026-12-19T03:22:04.728884Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-uncharted12",
+    "puzzleNum": 36,
+    "title": "Uncharted 12",
+    "field": "sudokupad_solves",
+    "previous": 80,
+    "current": 81
   }
 ]
