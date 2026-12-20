@@ -84185,5 +84185,16 @@
     "field": "sudokupad_solves",
     "previous": 768,
     "current": 769
+  },
+  {
+    "id": "2026-12-20T12:22:18.396065Z-0",
+    "time": "2026-12-20T12:22:18.396065Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris",
+    "puzzleNum": 46,
+    "title": "Tetris",
+    "field": "sudokupad_solves",
+    "previous": 962,
+    "current": 963
   }
 ]
