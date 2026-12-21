@@ -84834,5 +84834,16 @@
     "field": "sudokupad_solves",
     "previous": 965,
     "current": 966
+  },
+  {
+    "id": "2026-12-21T22:52:19.730099Z-0",
+    "time": "2026-12-21T22:52:19.730099Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink3",
+    "puzzleNum": 19,
+    "title": "Blink III",
+    "field": "sudokupad_solves",
+    "previous": 348,
+    "current": 349
   }
 ]
