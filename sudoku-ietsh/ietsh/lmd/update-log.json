@@ -84317,5 +84317,38 @@
     "field": "sudokupad_solves",
     "previous": 774,
     "current": 775
+  },
+  {
+    "id": "2026-12-21T00:02:09.554060Z-0",
+    "time": "2026-12-21T00:02:09.554060Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 244,
+    "current": 245
+  },
+  {
+    "id": "2026-12-21T00:02:09.554060Z-1",
+    "time": "2026-12-21T00:02:09.554060Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 149,
+    "current": 150
+  },
+  {
+    "id": "2026-12-21T00:02:09.554060Z-2",
+    "time": "2026-12-21T00:02:09.554060Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 775,
+    "current": 776
   }
 ]
