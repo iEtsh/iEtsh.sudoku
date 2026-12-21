@@ -84669,5 +84669,27 @@
     "field": "solves",
     "previous": 214,
     "current": 215
+  },
+  {
+    "id": "2026-12-21T16:42:27.095172Z-0",
+    "time": "2026-12-21T16:42:27.095172Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-27svs28s",
+    "puzzleNum": 28,
+    "title": "27s vs 28s",
+    "field": "sudokupad_solves",
+    "previous": 112,
+    "current": 113
+  },
+  {
+    "id": "2026-12-21T16:42:27.095172Z-1",
+    "time": "2026-12-21T16:42:27.095172Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink3",
+    "puzzleNum": 19,
+    "title": "Blink III",
+    "field": "solves",
+    "previous": 168,
+    "current": 169
   }
 ]

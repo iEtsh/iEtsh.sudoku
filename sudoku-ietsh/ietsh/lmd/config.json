@@ -326,7 +326,7 @@
       "puzz": "https://sudokupad.app/134eka3x8y",
       "lmd": "000V48",
       "solves": 45,
-      "sudokupad_solves": 112,
+      "sudokupad_solves": 113,
       "rating": "92%",
       "image": "images/000V48.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=19cdcf1b-53071-3030305634382d31"
@@ -459,7 +459,7 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/505e2zbaw0",
       "lmd": "000UDT",
-      "solves": 168,
+      "solves": 169,
       "rating": "79%",
       "author_rated": false,
       "image": "images/000UDT.png",
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-21T16:32:13.265762Z"
+  "last_check": "2026-12-21T16:42:27.081738Z"
 }
