@@ -84482,5 +84482,16 @@
     "field": "sudokupad_solves",
     "previous": 781,
     "current": 782
+  },
+  {
+    "id": "2026-12-21T09:22:23.825634Z-0",
+    "time": "2026-12-21T09:22:23.825634Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots",
+    "puzzleNum": 13,
+    "title": "Vibrant Spots",
+    "field": "sudokupad_solves",
+    "previous": 288,
+    "current": 289
   }
 ]
