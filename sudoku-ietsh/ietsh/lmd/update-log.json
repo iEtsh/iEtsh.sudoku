@@ -84691,5 +84691,16 @@
     "field": "solves",
     "previous": 168,
     "current": 169
+  },
+  {
+    "id": "2026-12-21T16:52:07.079393Z-0",
+    "time": "2026-12-21T16:52:07.079393Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-27svs28s",
+    "puzzleNum": 28,
+    "title": "27s vs 28s",
+    "field": "solves",
+    "previous": 45,
+    "current": 46
   }
 ]
