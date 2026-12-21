@@ -414,11 +414,11 @@
       "stars": 2,
       "puzz": "https://sudokupad.app/gunf4ya35z",
       "lmd": "000UM4",
-      "solves": 133,
-      "rating": "89%",
+      "solves": 134,
+      "rating": "90%",
       "author_rated": false,
       "image": "images/000UM4.jpg",
-      "sudokupad_solves": 386,
+      "sudokupad_solves": 387,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=c72fdaf9-52300-303030554d342d31"
     },
     {
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-21T10:32:06.682800Z"
+  "last_check": "2026-12-21T10:42:04.054138Z"
 }
