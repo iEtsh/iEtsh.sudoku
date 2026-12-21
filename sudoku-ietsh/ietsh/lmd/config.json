@@ -310,8 +310,8 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/nr491f32z2",
       "lmd": "000V73",
-      "solves": 44,
-      "sudokupad_solves": 154,
+      "solves": 45,
+      "sudokupad_solves": 155,
       "rating": "89%",
       "image": "images/000V73.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=734d050c-53198-3030305637332d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-21T15:52:07.646711Z"
+  "last_check": "2026-12-21T16:02:18.467121Z"
 }
