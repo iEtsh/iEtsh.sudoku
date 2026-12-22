@@ -85164,5 +85164,27 @@
     "field": "solves",
     "previous": 245,
     "current": 246
+  },
+  {
+    "id": "2026-12-22T22:52:07.095649Z-0",
+    "time": "2026-12-22T22:52:07.095649Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 251,
+    "current": 252
+  },
+  {
+    "id": "2026-12-22T22:52:07.095649Z-1",
+    "time": "2026-12-22T22:52:07.095649Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "sudokupad_solves",
+    "previous": 1302,
+    "current": 1303
   }
 ]
