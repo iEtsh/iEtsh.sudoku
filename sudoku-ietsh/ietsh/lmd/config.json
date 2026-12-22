@@ -221,7 +221,7 @@
       "puzz": "https://sudokupad.app/fv3z1s15iy",
       "lmd": "000VCU",
       "solves": 85,
-      "sudokupad_solves": 250,
+      "sudokupad_solves": 251,
       "rating": "93%",
       "image": "images/000VCU.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=08965aa4-53460-3030305643552d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-22T23:32:02.229571Z"
+  "last_check": "2026-12-22T23:42:19.197595Z"
 }
