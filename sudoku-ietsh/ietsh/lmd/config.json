@@ -56,7 +56,7 @@
       "puzz": "https://sudokupad.app/1bs4gc1spt",
       "lmd": "000WE7",
       "solves": 248,
-      "sudokupad_solves": 976,
+      "sudokupad_solves": 977,
       "rating": "91%",
       "image": "images/000WE7_9e958067b066.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=ada01704-55271-3030305745372d31"
@@ -740,10 +740,10 @@
       "rating": "81%",
       "author_rated": false,
       "image": "images/000SBZ_7888010316bd.png",
-      "sudokupad_solves": 517,
+      "sudokupad_solves": 518,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=6e6b6efb-48131-30303053425a2d31",
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-23T21:12:03.155579Z"
+  "last_check": "2026-12-23T21:22:07.027415Z"
 }
