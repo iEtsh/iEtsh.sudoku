@@ -519,11 +519,11 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/cfrqw6red1",
       "lmd": "000U75",
-      "solves": 171,
+      "solves": 172,
       "rating": "80%",
       "author_rated": false,
       "image": "images/000U75.png",
-      "sudokupad_solves": 320,
+      "sudokupad_solves": 321,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=e22c7fa6-51526-3030305537352d31"
     },
     {
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-23T20:22:10.925274Z"
+  "last_check": "2026-12-23T20:32:10.206856Z"
 }
