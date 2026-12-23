@@ -26,7 +26,7 @@
       "puzz": "https://sudokupad.app/jt1q73i07y?setting-outlinesondigits=true",
       "lmd": "000WHG",
       "solves": 155,
-      "sudokupad_solves": 801,
+      "sudokupad_solves": 802,
       "rating": "90%",
       "image": "images/000WHG_241eae496aae.jpg",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=c98f3a1a-55398-3030305748472d31"
@@ -418,7 +418,7 @@
       "rating": "90%",
       "author_rated": false,
       "image": "images/000UM4.jpg",
-      "sudokupad_solves": 390,
+      "sudokupad_solves": 391,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=c72fdaf9-52300-303030554d342d31"
     },
     {
@@ -444,11 +444,11 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/l0vo4o13rd",
       "lmd": "000UFT",
-      "solves": 221,
+      "solves": 222,
       "rating": "86%",
       "author_rated": false,
       "image": "images/000UFT.png",
-      "sudokupad_solves": 595,
+      "sudokupad_solves": 596,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=21b0b8f5-51976-3030305546542d31"
     },
     {
@@ -459,11 +459,11 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/505e2zbaw0",
       "lmd": "000UDT",
-      "solves": 170,
-      "rating": "79%",
+      "solves": 171,
+      "rating": "80%",
       "author_rated": false,
       "image": "images/000UDT.png",
-      "sudokupad_solves": 350,
+      "sudokupad_solves": 351,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=2108b83a-51855-3030305544542d31"
     },
     {
@@ -474,11 +474,11 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/q4yzi1h1e6",
       "lmd": "000UCQ",
-      "solves": 114,
-      "rating": "84%",
+      "solves": 115,
+      "rating": "85%",
       "author_rated": false,
       "image": "images/000UCQ.png",
-      "sudokupad_solves": 259,
+      "sudokupad_solves": 260,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=16a3871c-51807-3030305543512d31"
     },
     {
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-23T20:52:23.432113Z"
+  "last_check": "2026-12-23T21:02:08.851904Z"
 }
