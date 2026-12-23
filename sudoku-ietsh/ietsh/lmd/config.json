@@ -250,7 +250,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/qm58t9iymm",
       "lmd": "000VCF",
-      "solves": 160,
+      "solves": 161,
       "sudokupad_solves": 1305,
       "rating": "96%",
       "image": "images/000VCF.png",
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-23T19:02:13.357900Z"
+  "last_check": "2026-12-23T19:12:07.002324Z"
 }
