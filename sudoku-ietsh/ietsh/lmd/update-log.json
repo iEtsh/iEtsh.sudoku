@@ -85626,5 +85626,49 @@
     "field": "sudokupad_solves",
     "previous": 517,
     "current": 518
+  },
+  {
+    "id": "2026-12-23T21:32:28.993736Z-0",
+    "time": "2026-12-23T21:32:28.993736Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 155,
+    "current": 156
+  },
+  {
+    "id": "2026-12-23T21:32:28.993736Z-1",
+    "time": "2026-12-23T21:32:28.993736Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 802,
+    "current": 803
+  },
+  {
+    "id": "2026-12-23T21:32:28.993736Z-2",
+    "time": "2026-12-23T21:32:28.993736Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "solves",
+    "previous": 156,
+    "current": 157
+  },
+  {
+    "id": "2026-12-23T21:32:28.993736Z-3",
+    "time": "2026-12-23T21:32:28.993736Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tetris2",
+    "puzzleNum": 47,
+    "title": "Tetris 2",
+    "field": "sudokupad_solves",
+    "previous": 637,
+    "current": 638
   }
 ]
