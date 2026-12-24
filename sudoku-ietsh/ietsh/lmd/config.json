@@ -251,7 +251,7 @@
       "puzz": "https://sudokupad.app/qm58t9iymm",
       "lmd": "000VCF",
       "solves": 161,
-      "sudokupad_solves": 1306,
+      "sudokupad_solves": 1307,
       "rating": "96%",
       "image": "images/000VCF.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=6ba26807-53443-3030305643462d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-24T12:22:06.721944Z"
+  "last_check": "2026-12-24T12:32:13.880958Z"
 }
