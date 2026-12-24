@@ -85758,5 +85758,27 @@
     "field": "sudokupad_solves",
     "previous": 99,
     "current": 100
+  },
+  {
+    "id": "2026-12-24T14:32:06.913785Z-0",
+    "time": "2026-12-24T14:32:06.913785Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 156,
+    "current": 157
+  },
+  {
+    "id": "2026-12-24T14:32:06.913785Z-1",
+    "time": "2026-12-24T14:32:06.913785Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "sudokupad_solves",
+    "previous": 803,
+    "current": 804
   }
 ]
