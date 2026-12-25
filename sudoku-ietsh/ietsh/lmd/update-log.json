@@ -85945,5 +85945,27 @@
     "field": "sudokupad_solves",
     "previous": 980,
     "current": 981
+  },
+  {
+    "id": "2026-12-25T11:12:19.300557Z-0",
+    "time": "2026-12-25T11:12:19.300557Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink5",
+    "puzzleNum": 21,
+    "title": "Blink V",
+    "field": "solves",
+    "previous": 215,
+    "current": 216
+  },
+  {
+    "id": "2026-12-25T11:12:19.300557Z-1",
+    "time": "2026-12-25T11:12:19.300557Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink5",
+    "puzzleNum": 21,
+    "title": "Blink V",
+    "field": "sudokupad_solves",
+    "previous": 462,
+    "current": 463
   }
 ]
