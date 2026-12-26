@@ -86154,5 +86154,16 @@
     "field": "sudokupad_solves",
     "previous": 985,
     "current": 986
+  },
+  {
+    "id": "2026-12-26T11:22:03.691201Z-0",
+    "time": "2026-12-26T11:22:03.691201Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-lonelyhouse",
+    "puzzleNum": 9,
+    "title": "Lonely House",
+    "field": "sudokupad_solves",
+    "previous": 146,
+    "current": 147
   }
 ]
