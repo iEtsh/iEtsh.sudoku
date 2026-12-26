@@ -86055,5 +86055,27 @@
     "field": "sudokupad_solves",
     "previous": 808,
     "current": 809
+  },
+  {
+    "id": "2026-12-26T05:52:02.841484Z-0",
+    "time": "2026-12-26T05:52:02.841484Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots4",
+    "puzzleNum": 17,
+    "title": "Vibrant Spots IV",
+    "field": "solves",
+    "previous": 69,
+    "current": 70
+  },
+  {
+    "id": "2026-12-26T05:52:02.841484Z-1",
+    "time": "2026-12-26T05:52:02.841484Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-vibrantspots4",
+    "puzzleNum": 17,
+    "title": "Vibrant Spots IV",
+    "field": "sudokupad_solves",
+    "previous": 125,
+    "current": 126
   }
 ]

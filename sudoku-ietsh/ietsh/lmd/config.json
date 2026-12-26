@@ -489,11 +489,11 @@
       "stars": 5,
       "puzz": "https://sudokupad.app/402m41n7ya",
       "lmd": "000U9Y",
-      "solves": 69,
+      "solves": 70,
       "rating": "91%",
       "author_rated": false,
       "image": "images/000U9Y.png",
-      "sudokupad_solves": 125,
+      "sudokupad_solves": 126,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=f4120419-51679-3030305539592d31"
     },
     {
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-26T05:42:26.066479Z"
+  "last_check": "2026-12-26T05:52:02.821114Z"
 }
