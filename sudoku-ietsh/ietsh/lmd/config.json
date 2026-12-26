@@ -191,7 +191,7 @@
       "puzz": "https://sudokupad.app/c5opq1vrkj",
       "lmd": "000VI2",
       "solves": 16,
-      "sudokupad_solves": 26,
+      "sudokupad_solves": 27,
       "rating": "87%",
       "image": "images/000VI2.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=b5d6c549-53684-3030305649322d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-26T11:32:16.174268Z"
+  "last_check": "2026-12-26T11:42:03.386629Z"
 }

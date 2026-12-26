@@ -86165,5 +86165,16 @@
     "field": "sudokupad_solves",
     "previous": 146,
     "current": 147
+  },
+  {
+    "id": "2026-12-26T11:42:03.406617Z-0",
+    "time": "2026-12-26T11:42:03.406617Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-nerveshredder",
+    "puzzleNum": 37,
+    "title": "Nerve Shredder",
+    "field": "sudokupad_solves",
+    "previous": 26,
+    "current": 27
   }
 ]
