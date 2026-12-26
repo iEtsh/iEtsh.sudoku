@@ -86132,5 +86132,16 @@
     "field": "sudokupad_solves",
     "previous": 202,
     "current": 203
+  },
+  {
+    "id": "2026-12-26T10:52:28.585908Z-0",
+    "time": "2026-12-26T10:52:28.585908Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-entropydominion",
+    "puzzleNum": 7,
+    "title": "Entropy Dominion",
+    "field": "sudokupad_solves",
+    "previous": 203,
+    "current": 204
   }
 ]
