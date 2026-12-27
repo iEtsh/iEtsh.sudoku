@@ -86275,5 +86275,27 @@
     "field": "solves",
     "previous": 128,
     "current": 129
+  },
+  {
+    "id": "2026-12-27T00:52:04.270434Z-0",
+    "time": "2026-12-27T00:52:04.270434Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "solves",
+    "previous": 161,
+    "current": 162
+  },
+  {
+    "id": "2026-12-27T00:52:04.270434Z-1",
+    "time": "2026-12-27T00:52:04.270434Z",
+    "type": "Rating Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "rating",
+    "previous": "96%",
+    "current": "97%"
   }
 ]
