@@ -86451,5 +86451,16 @@
     "field": "sudokupad_solves",
     "previous": 155,
     "current": 156
+  },
+  {
+    "id": "2026-12-28T06:12:07.165381Z-0",
+    "time": "2026-12-28T06:12:07.165381Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-breadcrumbs",
+    "puzzleNum": 29,
+    "title": "Breadcrumbs",
+    "field": "solves",
+    "previous": 45,
+    "current": 46
   }
 ]

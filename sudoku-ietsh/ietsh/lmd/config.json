@@ -310,7 +310,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/nr491f32z2",
       "lmd": "000V73",
-      "solves": 45,
+      "solves": 46,
       "sudokupad_solves": 156,
       "rating": "89%",
       "image": "images/000V73.png",
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-28T06:02:15.299510Z"
+  "last_check": "2026-12-28T06:12:07.150030Z"
 }
