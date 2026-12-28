@@ -86440,5 +86440,16 @@
     "field": "sudokupad_solves",
     "previous": 991,
     "current": 992
+  },
+  {
+    "id": "2026-12-28T06:02:15.312378Z-0",
+    "time": "2026-12-28T06:02:15.312378Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-breadcrumbs",
+    "puzzleNum": 29,
+    "title": "Breadcrumbs",
+    "field": "sudokupad_solves",
+    "previous": 155,
+    "current": 156
   }
 ]
