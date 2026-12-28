@@ -86594,5 +86594,16 @@
     "field": "sudokupad_solves",
     "previous": 815,
     "current": 816
+  },
+  {
+    "id": "2026-12-28T16:52:08.353960Z-0",
+    "time": "2026-12-28T16:52:08.353960Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-uncharted12",
+    "puzzleNum": 36,
+    "title": "Uncharted 12",
+    "field": "solves",
+    "previous": 41,
+    "current": 42
   }
 ]

@@ -205,7 +205,7 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/7w4ofyxjy8",
       "lmd": "000VFT",
-      "solves": 41,
+      "solves": 42,
       "sudokupad_solves": 82,
       "rating": "94%",
       "image": "images/000VFT.png",
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-28T16:44:03.732822Z"
+  "last_check": "2026-12-28T16:52:08.333814Z"
 }
