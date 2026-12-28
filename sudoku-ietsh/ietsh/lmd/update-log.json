@@ -86484,5 +86484,27 @@
     "field": "sudokupad_solves",
     "previous": 1308,
     "current": 1309
+  },
+  {
+    "id": "2026-12-28T10:32:09.547858Z-0",
+    "time": "2026-12-28T10:32:09.547858Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "solves",
+    "previous": 163,
+    "current": 164
+  },
+  {
+    "id": "2026-12-28T10:32:09.547858Z-1",
+    "time": "2026-12-28T10:32:09.547858Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-renbanzipper",
+    "puzzleNum": 33,
+    "title": "Renban Zipper",
+    "field": "sudokupad_solves",
+    "previous": 1309,
+    "current": 1310
   }
 ]
