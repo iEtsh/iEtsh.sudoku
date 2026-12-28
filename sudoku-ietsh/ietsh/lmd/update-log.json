@@ -86462,5 +86462,16 @@
     "field": "solves",
     "previous": 45,
     "current": 46
+  },
+  {
+    "id": "2026-12-28T06:22:10.440304Z-0",
+    "time": "2026-12-28T06:22:10.440304Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-riverbank",
+    "puzzleNum": 48,
+    "title": "Riverbank",
+    "field": "solves",
+    "previous": 161,
+    "current": 162
   }
 ]
