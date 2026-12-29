@@ -86979,5 +86979,27 @@
     "field": "sudokupad_solves",
     "previous": 597,
     "current": 598
+  },
+  {
+    "id": "2026-12-29T22:02:29.108716Z-0",
+    "time": "2026-12-29T22:02:29.108716Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 260,
+    "current": 261
+  },
+  {
+    "id": "2026-12-29T22:02:29.108716Z-1",
+    "time": "2026-12-29T22:02:29.108716Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink4",
+    "puzzleNum": 20,
+    "title": "Blink IV",
+    "field": "sudokupad_solves",
+    "previous": 598,
+    "current": 599
   }
 ]
