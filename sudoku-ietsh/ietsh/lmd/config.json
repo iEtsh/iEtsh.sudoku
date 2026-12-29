@@ -71,7 +71,7 @@
       "puzz": "https://sudokupad.app/4vwlm9i6z4",
       "lmd": "000W4A",
       "solves": 51,
-      "sudokupad_solves": 126,
+      "sudokupad_solves": 127,
       "rating": "90%",
       "image": "images/000W4A_d433520d9996.jpg",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=b0c4b87e-54849-3030305734412d31"
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-29T10:02:06.138021Z"
+  "last_check": "2026-12-29T10:12:05.482347Z"
 }

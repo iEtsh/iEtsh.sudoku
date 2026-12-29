@@ -86814,5 +86814,16 @@
     "field": "rating",
     "previous": "80%",
     "current": "79%"
+  },
+  {
+    "id": "2026-12-29T10:12:05.500744Z-0",
+    "time": "2026-12-29T10:12:05.500744Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-policeii",
+    "puzzleNum": 45,
+    "title": "Police II",
+    "field": "sudokupad_solves",
+    "previous": 126,
+    "current": 127
   }
 ]
