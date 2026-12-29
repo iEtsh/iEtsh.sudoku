@@ -86880,5 +86880,16 @@
     "field": "sudokupad_solves",
     "previous": 645,
     "current": 646
+  },
+  {
+    "id": "2026-12-29T16:22:04.052537Z-0",
+    "time": "2026-12-29T16:22:04.052537Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-heartstring",
+    "puzzleNum": 32,
+    "title": "Heartstring",
+    "field": "sudokupad_solves",
+    "previous": 132,
+    "current": 133
   }
 ]
