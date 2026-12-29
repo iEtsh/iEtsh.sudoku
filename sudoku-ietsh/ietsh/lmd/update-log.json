@@ -86957,5 +86957,27 @@
     "field": "sudokupad_solves",
     "previous": 259,
     "current": 260
+  },
+  {
+    "id": "2026-12-29T20:02:15.205051Z-0",
+    "time": "2026-12-29T20:02:15.205051Z",
+    "type": "LMD Solvers Changed",
+    "puzzleId": "ietsh-blink4",
+    "puzzleNum": 20,
+    "title": "Blink IV",
+    "field": "solves",
+    "previous": 222,
+    "current": 223
+  },
+  {
+    "id": "2026-12-29T20:02:15.205051Z-1",
+    "time": "2026-12-29T20:02:15.205051Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-blink4",
+    "puzzleNum": 20,
+    "title": "Blink IV",
+    "field": "sudokupad_solves",
+    "previous": 597,
+    "current": 598
   }
 ]
