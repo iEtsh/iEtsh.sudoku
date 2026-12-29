@@ -459,11 +459,11 @@
       "stars": 1,
       "puzz": "https://sudokupad.app/505e2zbaw0",
       "lmd": "000UDT",
-      "solves": 172,
-      "rating": "80%",
+      "solves": 173,
+      "rating": "79%",
       "author_rated": false,
       "image": "images/000UDT.png",
-      "sudokupad_solves": 352,
+      "sudokupad_solves": 353,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=2108b83a-51855-3030305544542d31"
     },
     {
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2026-12-29T08:42:06.185549Z"
+  "last_check": "2026-12-29T08:52:08.124611Z"
 }
