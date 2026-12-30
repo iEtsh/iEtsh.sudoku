@@ -87023,5 +87023,16 @@
     "field": "sudokupad_solves",
     "previous": 819,
     "current": 820
+  },
+  {
+    "id": "2026-12-30T12:52:18.176716Z-0",
+    "time": "2026-12-30T12:52:18.176716Z",
+    "type": "SudokuPad Solvers Changed",
+    "puzzleId": "ietsh-tripropeller",
+    "puzzleNum": 49,
+    "title": "Tripropeller",
+    "field": "sudokupad_solves",
+    "previous": 261,
+    "current": 262
   }
 ]
