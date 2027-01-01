@@ -130,9 +130,9 @@
       "author_rated": false,
       "puzz": "https://sudokupad.app/2zp4wfcfc2?setting-outlinesondigits=true",
       "lmd": "000VSB",
-      "solves": 19,
+      "solves": 20,
       "sudokupad_solves": 70,
-      "rating": "91%",
+      "rating": "88%",
       "image": "images/000VSB.png",
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=2f3bc15d-54294-3030305653422d31"
     },
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2027-01-01T13:32:08.894011Z"
+  "last_check": "2027-01-01T13:42:01.529571Z"
 }
