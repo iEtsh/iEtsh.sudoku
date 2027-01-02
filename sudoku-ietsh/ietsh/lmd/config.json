@@ -534,11 +534,11 @@
       "stars": 3,
       "puzz": "https://sudokupad.app/ctp85b8w6b",
       "lmd": "000U4O",
-      "solves": 101,
+      "solves": 102,
       "rating": "92%",
       "author_rated": false,
       "image": "images/000U4O.png",
-      "sudokupad_solves": 247,
+      "sudokupad_solves": 248,
       "image_source": "https://logic-masters.de/Dateien/bild.php?data=b5c65aec-51410-30303055344f2d31"
     },
     {
@@ -745,5 +745,5 @@
       "image_page_version": "16. April 2026, 12:14"
     }
   ],
-  "last_check": "2027-01-02T16:02:23.663256Z"
+  "last_check": "2027-01-02T16:12:02.525883Z"
 }
